@@ -236,8 +236,8 @@ def main():
         output = Path(os.environ.get("OUTPUT_DIR", "recomputed/meis"))
         output.mkdir(parents=True, exist_ok=True)
         dest = output / f"{dataset}_{name}_meis.npz"
-        digest = digest(path)
-        if dest.exists() and np.load(dest)["sha256"] == digest:
+        checkpoint_sha256 = digest(path)
+        if dest.exists() and np.load(dest)["sha256"] == checkpoint_sha256:
             continue
         images, acts, trace = ex.optimize_meis(
             model.to(device), range(len(ids)), device, lo, hi
@@ -251,7 +251,7 @@ def main():
             ids=ids,
             limits=[lo, hi],
             checkpoint=str(path),
-            sha256=digest,
+            sha256=checkpoint_sha256,
         )
         temp.replace(dest)
         print("Finished", dataset, name, flush=True)

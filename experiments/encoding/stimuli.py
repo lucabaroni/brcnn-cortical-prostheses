@@ -13,7 +13,7 @@ SIZE = 2.67
 RADII = np.logspace(-2, np.log10(2), 40)
 PHASES = np.linspace(0, 2 * np.pi, 37)[:-1]
 ORIENTATIONS = np.linspace(0, np.pi, 37)[:-1]
-FREQUENCIES = np.linspace(0.5, 1.5, 5)
+FREQUENCIES = np.arange(0.25, 6.001, 0.25)
 
 
 def parameters():

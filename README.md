@@ -19,8 +19,8 @@ Code and results for the visual encoding experiments in *Beyond retinotopy: expl
 Clone the cleanup branch. Run the following commands from its root with Python 3.9. The analysis uses the bundled predictions, trial statistics, MEIs, grating responses and perturbation correlations.
 
 ```bash
-git clone --branch codex/manuscript-cleanup --single-branch https://github.com/lucabaroni/reCNN_visual_prosthesis.git
-cd reCNN_visual_prosthesis
+git clone --branch codex/manuscript-cleanup --single-branch https://github.com/lucabaroni/brcnn-cortical-prostheses.git
+cd brcnn-cortical-prostheses
 python3.9 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -86,7 +86,7 @@ python -m experiments.map_errors.score fixed --archive recomputed/map-inference
 python -m experiments.map_errors.score combined
 ```
 
-**Visual probes.** The MEI and grating commands use the bundled weights and preferences. Run the single-start simulated MEIs before the BCNN multi-start command. Fresh measurements go under `recomputed/`.
+**Visual probes.** The MEI and grating commands use the bundled weights and preferences. Run the single-start simulated MEIs before the BCNN multi-start command. Fresh measurements go under `recomputed/`. Pass `--remeasure-preferences` to the macaque size experiment to repeat the full-field grating search and receptive-field center fits before measuring the curves.
 
 ```bash
 python -m experiments.encoding.models_and_meis macaque

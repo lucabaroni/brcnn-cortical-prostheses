@@ -38,8 +38,10 @@ def main():
     exc, inh = np.arange(20000), np.arange(5000)
     ids = np.r_[exc, inh + 37500]
     x, y, ori = get_positions_and_orientations(DATA / "simulation_preferences.pkl", ids)
+    trainer_seed = 0
     energy = args.fit == "simulation_energy"
     if energy:
+        trainer_seed = 1
         model = EnergyModel(
             {},
             seed=0,
@@ -59,7 +61,17 @@ def main():
             }
             config.update(num_rotations=32, stride=1, use_avg_reg=False)
             batch_size = cfg["batch_size"]
-            trainer.update(lr_init=cfg["lr_init"], fine_tune="core")
+            # Core v8 came from the earlier LSV1M sweep. Its trainer defaults
+            # differ from the January fits used for the map-error analysis.
+            trainer_seed = cfg.get("seed", 1)
+            trainer.update(
+                lr_init=cfg["lr_init"],
+                fine_tune="core",
+                max_iter=1000,
+                lr_decay_steps=cfg.get("lr_decay_steps", 3),
+                patience=cfg.get("patience", 4),
+                adamw=cfg.get("adamW", False),
+            )
         else:
             config = dict(source["model_config"])
             trainer = dict(source["trainer_config"])
@@ -71,12 +83,12 @@ def main():
     loaders = get_LSV1M_dataloaders_preprocessed(
         exc_neuron_idxs=exc,
         inh_neuron_idxs=inh,
-        center_input=energy,
+        center_input=args.fit in ("simulation_energy", "simulation_brcnn"),
         batch_size=batch_size,
     )
     trainer["device"] = args.device
     _, _, state = nnvision_trainer(
-        model.to(args.device), loaders, seed=int(energy), **trainer
+        model.to(args.device), loaders, seed=trainer_seed, **trainer
     )
     args.output.mkdir(parents=True, exist_ok=True)
     torch.save(state, args.output / (args.fit + ".pt"))
