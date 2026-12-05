@@ -1,0 +1,41 @@
+{
+  "checkpoint": {
+    "path": "checkpoints/simulation_brcnn.pt",
+    "sha256": "b50413f235459a93ff94334cc7762cd43e151c73797ab10732491c04eb2a73cf"
+  },
+  "population": "held-out subset 1",
+  "seed": 0,
+  "positions_file": "data/simulation_preferences.pkl",
+  "positions_sha256": "ce1b5804a8dddf8bc87698e9c099b33557115794cea0146701ed49e82a4c6300",
+  "pixel_range": [
+    -1.8347,
+    2.1465
+  ],
+  "field_width_deg": 11,
+  "image_width_px": 55,
+  "full_field_search": "36 orientations [0,pi), 11 frequencies 0.5-1.5 c/deg, 36 phases [0,2pi)",
+  "frequency_boundary_counts": [
+    0,
+    0
+  ],
+  "radius95": "First sampled disk radius above 95% of phase peak; select phase maximizing response there",
+  "suppression_index": "1 - response at 5.5 deg / response at selected radius95, both above gray",
+  "precision": "FP16 convolution, FP32 readout, validated against ordinary full-frame FP32 on each neuron",
+  "max_validation_abs_error": 0.002019166946411133,
+  "summary": {
+    "exc": {
+      "count": 80,
+      "valid": 80,
+      "median_radius95_deg": 1.1282051282051282,
+      "median_si": 0.004191547632217407,
+      "si_over_0p1": 0
+    },
+    "inh": {
+      "count": 20,
+      "valid": 20,
+      "median_radius95_deg": 1.1282051282051282,
+      "median_si": 0.0031686723232269287,
+      "si_over_0p1": 0
+    }
+  }
+}

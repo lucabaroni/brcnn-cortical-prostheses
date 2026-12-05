@@ -1,0 +1,19 @@
+{
+  "source_commit": "106ee55189ec56c4993176023df1d8ff70093a81",
+  "source_path": "to_delete/results_convnext_model.h5",
+  "deleted_in_commit": "f6b9c6b88f27ca51f621da320f82733d2e66de45",
+  "sha256": "07961b339cd65a9d5fbd555537ea224092e98c34fa40cf6dd542823e8767e73b",
+  "image_resolution": [
+    93,
+    93
+  ],
+  "neurons": 458,
+  "checkpoint_comparison": {
+    "training_neurons": 238,
+    "brcnn_position_max_abs_error": 0.0,
+    "brcnn_orientation_normalized_max_abs_error": 5.960464477539063e-08,
+    "energy_position_max_abs_error": 0.0,
+    "energy_orientation_radians_max_abs_error": 0.0,
+    "brcnn_loader_max_abs_error": 0.0
+  }
+}

@@ -1,53 +1,19 @@
-#!/bin/bash
-
-set -e
-
-# Define environment name
-ENV_NAME="orientation_aware_protocol_env"
-
-# Check if environment exists
-if conda env list | grep -q "^${ENV_NAME} "; then
-    echo "Environment $ENV_NAME already exists. Removing it..."
-    conda deactivate 2>/dev/null || true
-    conda env remove -n $ENV_NAME -y
-fi
-
-echo "Creating Conda environment: $ENV_NAME"
-# Create and activate Conda environment
-conda create -n $ENV_NAME python=3.9.21 -y
-source $(conda info --base)/etc/profile.d/conda.sh
-conda activate $ENV_NAME
-
-echo "Installing PyTorch and dependencies..."
-conda install \
-  pytorch==1.13.1 \
-  torchvision==0.14.1 \
-  torchaudio==0.13.1 \
-  pytorch-cuda=11.7 \
-  mkl=2023.1.0 \
-  -c pytorch -c nvidia
-
-# Create a dedicated directory for editable installs
-mkdir -p ~/github_packages
-cd ~/github_packages
-
-echo "Installing classical_exps from GitHub..."
-pip install -e git+https://github.com/lucabaroni/classical_exps.git@package-conversion#egg=classical_exps
-
-echo "Installing nnvision from GitHub..."
-pip install -e git+https://github.com/lucabaroni/nnvision.git@model_builder#egg=nnvision
-
-echo "Installing neuralpredictors from GitHub..."
-pip uninstall -y neuralpredictors || true
-pip install -e git+https://github.com/lucabaroni/neuralpredictors.git@recnn#egg=neuralpredictors
-
-pip install -e git+https://github.com/lucabaroni/featurevis_mod#egg=featurevis
-
-# Return to the original directory
-cd -
-
-echo "Installing project dependencies..."
-pip install protobuf seaborn wandb ipykernel 
-
-# Install project dependencies (current directory assumed to have the project)
-pip install -e .
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+interpreter="${PYTHON39:-python3.9}"
+env_dir="${BRCNN_ENV:-$PWD/.venv-models}"
+"$interpreter" -c 'import sys; assert sys.version_info[:2] == (3, 9), "Use Python 3.9"'
+"$interpreter" -m venv "$env_dir"
+source "$env_dir/bin/activate"
+export PIP_SRC="$VIRTUAL_ENV/src"
+python -m pip install --upgrade "pip<26" wheel "setuptools<81"
+python -m pip install torch==1.13.1 torchvision==0.14.1
+python -m pip install -r requirements.txt scikit-image==0.19.1 nnfabrik==0.2.1 param==1.5.1 wandb==0.17.9 einops
+python -m pip install 'git+https://github.com/CSNG-MFF/imagen.git@a4af248e161b896471d820f9f39e9374d99b1c69'
+# These forks provide the layers and trainer used by the fitted checkpoints.
+# Editable installs retain the nested packages in the historical distributions.
+python -m pip install --no-deps -e 'git+https://github.com/lucabaroni/neuralpredictors.git@571c0b31f50c90596952129ec3c74f3c3ada4165#egg=neuralpredictors' \
+    -e 'git+https://github.com/lucabaroni/nnvision.git@5d341b35ed9e3a7801629a73306ed27506a76701#egg=nnvision' \
+    -e 'git+https://github.com/lucabaroni/featurevis_mod.git@38fc91a35c38fff9261210bb3b5c52b335420c6d#egg=featurevis' \
+    -e 'git+https://github.com/lucabaroni/classical_exps.git@a8cba17e6025efb19bdd4379e28418e9fbb641b4#egg=classical_exps'

@@ -1,0 +1,21 @@
+{
+  "early": {
+    "image_mean": 114.35830701474569,
+    "image_std": 63.04176330566406,
+    "energy_input_offset": 0.2084599733352661
+  },
+  "one": {
+    "image_mean": 114.35830701474569,
+    "image_std": 63.04176330566406,
+    "energy_input_offset": 0.2084599733352661
+  },
+  "comparison": {
+    "image_mean": 114.53764787657387,
+    "image_std": 62.98880018867294,
+    "energy_input_offset": 0.20578819513320923
+  },
+  "simulation": {
+    "image_mean": 46.0751488088395,
+    "image_std": 25.120842002661494
+  }
+}

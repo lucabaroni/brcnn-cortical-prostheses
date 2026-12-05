@@ -4,6 +4,7 @@ import torch.nn.functional as F
 import torch
 from collections import OrderedDict
 from neuralpredictors.layers.cores.conv2d import RotationEquivariant2dCore
+from neuralpredictors.layers.activations import PiecewiseLinearExpNonlinearity
 from neuralpredictors.layers.readouts.multi_readout import MultiReadoutBase
 import logging
 import matplotlib.pyplot as plt

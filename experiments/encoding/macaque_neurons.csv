@@ -1,0 +1,1829 @@
+group,model,neuron_index,ccnorm
+Training macaque,BRCNN,0,0.6964526640064155
+Training macaque,BRCNN,1,0.45414528506770263
+Training macaque,BRCNN,2,0.5380845680248009
+Training macaque,BRCNN,3,0.7491593700945213
+Training macaque,BRCNN,4,0.35239807293254644
+Training macaque,BRCNN,5,0.6122048949258032
+Training macaque,BRCNN,6,-0.13379919472154828
+Training macaque,BRCNN,7,0.6232944507974676
+Training macaque,BRCNN,8,0.7316844616065455
+Training macaque,BRCNN,9,0.16507015768771766
+Training macaque,BRCNN,10,0.21621246006361647
+Training macaque,BRCNN,11,0.34224951335505654
+Training macaque,BRCNN,12,0.2323700360756073
+Training macaque,BRCNN,13,0.21961983378164135
+Training macaque,BRCNN,14,0.589831308684597
+Training macaque,BRCNN,15,0.5373720330825944
+Training macaque,BRCNN,16,0.757972217465043
+Training macaque,BRCNN,17,0.6382834954368113
+Training macaque,BRCNN,18,0.8041475437019112
+Training macaque,BRCNN,19,0.7480432294100224
+Training macaque,BRCNN,20,0.6270814933728225
+Training macaque,BRCNN,21,0.2742315901220056
+Training macaque,BRCNN,22,0.8281420461081148
+Training macaque,BRCNN,23,0.7326365507492667
+Training macaque,BRCNN,24,0.4703003861548856
+Training macaque,BRCNN,25,0.7349026190970482
+Training macaque,BRCNN,26,0.836097375908136
+Training macaque,BRCNN,27,0.27408281125865347
+Training macaque,BRCNN,28,0.5988609316840948
+Training macaque,BRCNN,29,0.46035645058650076
+Training macaque,BRCNN,30,0.8399655428447677
+Training macaque,BRCNN,31,0.3805044623189793
+Training macaque,BRCNN,32,0.6446764846038461
+Training macaque,BRCNN,33,0.4437329465053233
+Training macaque,BRCNN,34,0.5335374021455243
+Training macaque,BRCNN,35,0.6655720931772716
+Training macaque,BRCNN,36,0.2857779069894288
+Training macaque,BRCNN,37,-0.28715500239350855
+Training macaque,BRCNN,38,0.6161988754828774
+Training macaque,BRCNN,39,0.5614158185434531
+Training macaque,BRCNN,40,0.44603605461516016
+Training macaque,BRCNN,41,0.5470964950334926
+Training macaque,BRCNN,42,0.2582597975468761
+Training macaque,BRCNN,43,0.47029429602904393
+Training macaque,BRCNN,44,0.47573247704432525
+Training macaque,BRCNN,45,0.6414220199009258
+Training macaque,BRCNN,46,0.46835870854676764
+Training macaque,BRCNN,47,0.36145369590807763
+Training macaque,BRCNN,48,-0.060123368538139405
+Training macaque,BRCNN,49,0.7059177138991599
+Training macaque,BRCNN,50,0.6951599193035348
+Training macaque,BRCNN,51,0.5785912998545848
+Training macaque,BRCNN,52,0.46875998549837133
+Training macaque,BRCNN,53,0.32344904344165165
+Training macaque,BRCNN,54,0.8303217676209863
+Training macaque,BRCNN,55,0.26648742671483255
+Training macaque,BRCNN,56,0.7861343832511015
+Training macaque,BRCNN,57,0.21574333540146956
+Training macaque,BRCNN,58,0.519654291308086
+Training macaque,BRCNN,59,0.7420175053973967
+Training macaque,BRCNN,60,0.46387327356906516
+Training macaque,BRCNN,61,0.7961320616770731
+Training macaque,BRCNN,62,0.8186393456451752
+Training macaque,BRCNN,63,0.5676552029291552
+Training macaque,BRCNN,64,-0.1755875165600432
+Training macaque,BRCNN,65,0.06134819839328507
+Training macaque,BRCNN,66,-0.13037911079220868
+Training macaque,BRCNN,67,0.1340894407631779
+Training macaque,BRCNN,68,0.48504364942086414
+Training macaque,BRCNN,69,0.8289843941804499
+Training macaque,BRCNN,70,-0.022990436002046852
+Training macaque,BRCNN,71,0.7386370750471751
+Training macaque,BRCNN,72,0.002792640662427435
+Training macaque,BRCNN,73,0.7388632748610333
+Training macaque,BRCNN,75,-0.08971679216422454
+Training macaque,BRCNN,76,-0.24249665681118066
+Training macaque,BRCNN,77,-0.1767579546584701
+Training macaque,BRCNN,78,0.29101232771316754
+Training macaque,BRCNN,79,0.172279839005599
+Training macaque,BRCNN,80,0.3438648000718379
+Training macaque,BRCNN,81,0.510498343277753
+Training macaque,BRCNN,82,-0.11770481094203603
+Training macaque,BRCNN,83,0.5400460965417374
+Training macaque,BRCNN,84,0.29741839331182496
+Training macaque,BRCNN,85,-0.1331853362489046
+Training macaque,BRCNN,86,0.4550526779355914
+Training macaque,BRCNN,87,0.4526282855458192
+Training macaque,BRCNN,88,-0.08034578046663883
+Training macaque,BRCNN,89,0.6730456628888855
+Training macaque,BRCNN,90,0.1750417055692665
+Training macaque,BRCNN,91,0.2695480153107392
+Training macaque,BRCNN,92,0.4780692507592541
+Training macaque,BRCNN,93,0.22649983079432837
+Training macaque,BRCNN,94,0.3236771898145968
+Training macaque,BRCNN,95,0.7708566091204214
+Training macaque,BRCNN,96,0.3101775981392029
+Training macaque,BRCNN,97,0.021494991455578486
+Training macaque,BRCNN,98,-0.008129517871069303
+Training macaque,BRCNN,99,0.611741032812916
+Training macaque,BRCNN,100,0.6309101782296879
+Training macaque,BRCNN,101,-0.14330464325139405
+Training macaque,BRCNN,102,-0.11083312848053158
+Training macaque,BRCNN,103,0.6455064500752079
+Training macaque,BRCNN,104,-0.03727652207965755
+Training macaque,BRCNN,105,-0.0572855261935917
+Training macaque,BRCNN,106,0.49068821894224574
+Training macaque,BRCNN,107,0.11912958322330121
+Training macaque,BRCNN,108,0.0387981228029776
+Training macaque,BRCNN,109,0.3802939201345525
+Training macaque,BRCNN,110,0.13934933056767282
+Training macaque,BRCNN,111,0.34117460926604526
+Training macaque,BRCNN,112,0.13950814167811612
+Training macaque,BRCNN,113,0.7081622794294343
+Training macaque,BRCNN,114,-0.2976560998632391
+Training macaque,BRCNN,115,0.7256513658016339
+Training macaque,BRCNN,116,0.05226454326229336
+Training macaque,BRCNN,117,0.6124789909165737
+Training macaque,BRCNN,118,0.2478405085359409
+Training macaque,BRCNN,119,0.3368743860324513
+Training macaque,BRCNN,120,0.6541901293148665
+Training macaque,BRCNN,121,0.46827540560991165
+Training macaque,BRCNN,122,0.4735702374744496
+Training macaque,BRCNN,123,0.38392383263661745
+Training macaque,BRCNN,124,0.3497884806403043
+Training macaque,BRCNN,125,0.6777115406012021
+Training macaque,BRCNN,126,0.6081908728482817
+Training macaque,BRCNN,127,0.7001739588467196
+Training macaque,BRCNN,128,0.5257930542670035
+Training macaque,BRCNN,129,0.7393874999290775
+Training macaque,BRCNN,130,0.6945853106933336
+Training macaque,BRCNN,131,0.022543599013223056
+Training macaque,BRCNN,132,0.23673255964517056
+Training macaque,BRCNN,133,0.6607772458031803
+Training macaque,BRCNN,134,0.0006690398461702603
+Training macaque,BRCNN,135,0.09950731495631607
+Training macaque,BRCNN,136,0.7220724646921767
+Training macaque,BRCNN,137,0.16916475175972645
+Training macaque,BRCNN,138,0.7261853733316215
+Training macaque,BRCNN,139,0.20459869954519255
+Training macaque,BRCNN,140,0.5509010949460224
+Training macaque,BRCNN,141,-0.07983254324616255
+Training macaque,BRCNN,142,-0.5227378763763736
+Training macaque,BRCNN,143,-0.1223901033948612
+Training macaque,BRCNN,144,-0.36239780342744626
+Training macaque,BRCNN,145,-0.004246579067630687
+Training macaque,BRCNN,146,0.5551293613247337
+Training macaque,BRCNN,147,0.6775652686872904
+Training macaque,BRCNN,148,0.1708884674857712
+Training macaque,BRCNN,149,0.47338411753254406
+Training macaque,BRCNN,150,0.7399846139244942
+Training macaque,BRCNN,151,0.38250271799965546
+Training macaque,BRCNN,152,-0.07772073166409882
+Training macaque,BRCNN,153,0.7303246018524083
+Training macaque,BRCNN,154,0.7187318930537224
+Training macaque,BRCNN,155,0.6728752218022678
+Training macaque,BRCNN,156,0.8218860936838632
+Training macaque,BRCNN,157,0.6011910169322136
+Training macaque,BRCNN,158,0.3505560845921211
+Training macaque,BRCNN,159,0.29962029151863284
+Training macaque,BRCNN,160,0.23152669725513
+Training macaque,BRCNN,161,0.2830682853124549
+Training macaque,BRCNN,162,0.5279157300583333
+Training macaque,BRCNN,163,0.0661188934959312
+Training macaque,BRCNN,164,0.3267532165792429
+Training macaque,BRCNN,165,0.6095359715980174
+Training macaque,BRCNN,166,0.8244392794220933
+Training macaque,BRCNN,167,0.1405183894085952
+Training macaque,BRCNN,168,-0.11469627469803673
+Training macaque,BRCNN,169,0.7968776440564361
+Training macaque,BRCNN,170,0.4535574273211623
+Training macaque,BRCNN,171,0.5710128462928241
+Training macaque,BRCNN,172,0.6260460382491657
+Training macaque,BRCNN,173,0.7003928513748118
+Training macaque,BRCNN,174,0.7736245777191645
+Training macaque,BRCNN,175,0.6046515825918038
+Training macaque,BRCNN,176,0.4720463879241137
+Training macaque,BRCNN,177,0.4654859828331826
+Training macaque,BRCNN,178,0.8021191524460874
+Training macaque,BRCNN,179,0.5683898813756515
+Training macaque,BRCNN,180,0.05705104419226172
+Training macaque,BRCNN,181,0.5811851115121826
+Training macaque,BRCNN,182,0.6823693676099264
+Training macaque,BRCNN,183,0.7716865301075823
+Training macaque,BRCNN,184,0.37797641553057165
+Training macaque,BRCNN,185,0.6566632850743904
+Training macaque,BRCNN,186,0.11863705256283621
+Training macaque,BRCNN,187,0.6090812411738165
+Training macaque,BRCNN,188,0.5464547941729142
+Training macaque,BRCNN,189,0.6581963430640179
+Training macaque,BRCNN,190,0.7915810665068818
+Training macaque,BRCNN,191,0.803586589592681
+Training macaque,BRCNN,192,0.594545004207107
+Training macaque,BRCNN,193,0.40069602598246074
+Training macaque,BRCNN,194,0.4115212823303837
+Training macaque,BRCNN,195,0.6695417395489578
+Training macaque,BRCNN,196,0.44933726772911936
+Training macaque,BRCNN,197,0.3139307606963494
+Training macaque,BRCNN,198,0.6502155747785732
+Training macaque,BRCNN,199,0.6935408500823798
+Training macaque,BRCNN,200,0.2972605756288512
+Training macaque,BRCNN,201,0.4805352123913091
+Training macaque,BRCNN,202,0.36392812004544933
+Training macaque,BRCNN,203,0.5485840413604617
+Training macaque,BRCNN,204,0.6827834262290604
+Training macaque,BRCNN,205,0.5967354064688388
+Training macaque,BRCNN,206,0.7506101594874448
+Training macaque,BRCNN,207,0.7551730346837681
+Training macaque,BRCNN,208,0.6503747225680577
+Training macaque,BRCNN,209,-0.37077274821912576
+Training macaque,BRCNN,210,0.6492810016486397
+Training macaque,BRCNN,211,0.7786649383619608
+Training macaque,BRCNN,212,0.8229255551125253
+Training macaque,BRCNN,213,-0.23873841811238594
+Training macaque,BRCNN,214,0.7544397199525318
+Training macaque,BRCNN,215,0.7576439660343578
+Training macaque,BRCNN,216,0.6878500526383066
+Training macaque,BRCNN,217,0.43026698076502784
+Training macaque,BRCNN,218,0.7002151677728808
+Training macaque,BRCNN,219,0.511563346183623
+Training macaque,BRCNN,220,0.7925597421145247
+Training macaque,BRCNN,221,0.4486426379112679
+Training macaque,BRCNN,222,0.6549755902975295
+Training macaque,BRCNN,223,0.2301291742574957
+Training macaque,BRCNN,224,0.174983357134954
+Training macaque,BRCNN,225,0.6149840593286945
+Training macaque,BRCNN,226,0.7778133785392758
+Training macaque,BRCNN,227,0.7544635915226141
+Training macaque,BRCNN,228,0.8047983898934301
+Training macaque,BRCNN,229,0.26181157986390174
+Training macaque,BRCNN,230,0.16716255554766696
+Training macaque,BRCNN,231,0.16554586657478945
+Training macaque,BRCNN,232,0.8306757027860574
+Training macaque,BRCNN,233,0.7955883817342133
+Training macaque,BRCNN,234,0.20890710464193388
+Training macaque,BRCNN,235,0.26036522449297117
+Training macaque,BRCNN,236,0.8033875949441794
+Training macaque,BRCNN,237,0.3233797515819064
+Training macaque,One-layer BRCNN,0,0.2493009284129928
+Training macaque,One-layer BRCNN,1,0.07044378762908164
+Training macaque,One-layer BRCNN,2,0.6266298858443577
+Training macaque,One-layer BRCNN,3,0.3744207240846604
+Training macaque,One-layer BRCNN,4,0.2343701189201645
+Training macaque,One-layer BRCNN,5,0.2778150691220095
+Training macaque,One-layer BRCNN,6,-0.5073441433867435
+Training macaque,One-layer BRCNN,7,0.41582220291412986
+Training macaque,One-layer BRCNN,8,0.2679340536679112
+Training macaque,One-layer BRCNN,9,0.2361564914188417
+Training macaque,One-layer BRCNN,10,0.3863980102558446
+Training macaque,One-layer BRCNN,11,0.037756144484443616
+Training macaque,One-layer BRCNN,12,0.17549757393954912
+Training macaque,One-layer BRCNN,13,0.17541522238759308
+Training macaque,One-layer BRCNN,14,0.3661012279990095
+Training macaque,One-layer BRCNN,15,0.17809722543444115
+Training macaque,One-layer BRCNN,16,0.5234834568217935
+Training macaque,One-layer BRCNN,17,0.1169317336552343
+Training macaque,One-layer BRCNN,18,0.25162350811127493
+Training macaque,One-layer BRCNN,19,0.13127298615953092
+Training macaque,One-layer BRCNN,20,0.489228950092025
+Training macaque,One-layer BRCNN,21,0.3656295451455847
+Training macaque,One-layer BRCNN,22,0.17127631741752392
+Training macaque,One-layer BRCNN,23,0.5346035654779957
+Training macaque,One-layer BRCNN,24,0.03601077292984457
+Training macaque,One-layer BRCNN,25,0.2949845954335
+Training macaque,One-layer BRCNN,26,0.398069889264473
+Training macaque,One-layer BRCNN,27,0.06249047367841977
+Training macaque,One-layer BRCNN,28,0.36043874590377123
+Training macaque,One-layer BRCNN,29,0.06482452999398707
+Training macaque,One-layer BRCNN,30,0.4450621806251731
+Training macaque,One-layer BRCNN,31,0.1519465531975788
+Training macaque,One-layer BRCNN,32,0.3345312554146078
+Training macaque,One-layer BRCNN,33,-0.019359207943299386
+Training macaque,One-layer BRCNN,34,0.38898976666732266
+Training macaque,One-layer BRCNN,35,0.30367162549238785
+Training macaque,One-layer BRCNN,36,-0.09325996453090381
+Training macaque,One-layer BRCNN,37,-0.6681156655608952
+Training macaque,One-layer BRCNN,38,0.5297301449234121
+Training macaque,One-layer BRCNN,39,0.19631132392546918
+Training macaque,One-layer BRCNN,40,0.29074421620141294
+Training macaque,One-layer BRCNN,41,0.1391849071200888
+Training macaque,One-layer BRCNN,42,0.49503707648506573
+Training macaque,One-layer BRCNN,43,0.12693563039200575
+Training macaque,One-layer BRCNN,44,0.10642948999395115
+Training macaque,One-layer BRCNN,45,0.5242684902296938
+Training macaque,One-layer BRCNN,46,0.12789295068721174
+Training macaque,One-layer BRCNN,47,-0.0039921050504114096
+Training macaque,One-layer BRCNN,48,-0.1856926389824686
+Training macaque,One-layer BRCNN,49,0.2710271743925352
+Training macaque,One-layer BRCNN,50,0.5116178984996755
+Training macaque,One-layer BRCNN,51,0.21363463301863478
+Training macaque,One-layer BRCNN,52,0.03591875102486903
+Training macaque,One-layer BRCNN,53,0.34366585792371745
+Training macaque,One-layer BRCNN,54,0.6062278659306041
+Training macaque,One-layer BRCNN,55,0.014894137852027476
+Training macaque,One-layer BRCNN,56,0.2645360769724726
+Training macaque,One-layer BRCNN,57,0.21687953131333593
+Training macaque,One-layer BRCNN,58,0.5718763070320088
+Training macaque,One-layer BRCNN,59,0.5031041348418601
+Training macaque,One-layer BRCNN,60,0.20555641777978112
+Training macaque,One-layer BRCNN,61,0.40017161550072566
+Training macaque,One-layer BRCNN,62,0.35738264216924437
+Training macaque,One-layer BRCNN,63,0.5597236169541636
+Training macaque,One-layer BRCNN,64,-0.23425509833770433
+Training macaque,One-layer BRCNN,65,-0.0921884407383172
+Training macaque,One-layer BRCNN,66,-0.3011404122718297
+Training macaque,One-layer BRCNN,67,-0.7134858279019659
+Training macaque,One-layer BRCNN,68,0.05823501469953939
+Training macaque,One-layer BRCNN,69,0.33811507729378476
+Training macaque,One-layer BRCNN,70,-0.6490388945934791
+Training macaque,One-layer BRCNN,71,0.1250006669447531
+Training macaque,One-layer BRCNN,72,-0.23814444228371584
+Training macaque,One-layer BRCNN,73,0.09122343561095092
+Training macaque,One-layer BRCNN,75,-0.7308070820779082
+Training macaque,One-layer BRCNN,76,-0.7872492302287674
+Training macaque,One-layer BRCNN,77,-0.5110329084433424
+Training macaque,One-layer BRCNN,78,0.7156808746169685
+Training macaque,One-layer BRCNN,79,0.2892354659776631
+Training macaque,One-layer BRCNN,80,-0.21425306945345507
+Training macaque,One-layer BRCNN,81,-0.01500911724558492
+Training macaque,One-layer BRCNN,82,-0.5989865191322503
+Training macaque,One-layer BRCNN,83,0.360738816568053
+Training macaque,One-layer BRCNN,84,0.15325688275190774
+Training macaque,One-layer BRCNN,85,-0.004137599209061702
+Training macaque,One-layer BRCNN,86,-0.22672322315517687
+Training macaque,One-layer BRCNN,87,-0.06454367900917862
+Training macaque,One-layer BRCNN,88,-0.2853330156012416
+Training macaque,One-layer BRCNN,89,0.17250636065699215
+Training macaque,One-layer BRCNN,90,-0.022617113814841716
+Training macaque,One-layer BRCNN,91,-0.15395921659137116
+Training macaque,One-layer BRCNN,92,-0.014819979019970049
+Training macaque,One-layer BRCNN,93,-0.30673709072012056
+Training macaque,One-layer BRCNN,94,-0.0725279856860695
+Training macaque,One-layer BRCNN,95,0.37258941709143284
+Training macaque,One-layer BRCNN,96,0.6188850641858894
+Training macaque,One-layer BRCNN,97,0.2953106234533236
+Training macaque,One-layer BRCNN,98,-0.09405111101112014
+Training macaque,One-layer BRCNN,99,0.2479026705611602
+Training macaque,One-layer BRCNN,100,0.6033471822085766
+Training macaque,One-layer BRCNN,101,-0.5680405721003137
+Training macaque,One-layer BRCNN,102,-0.22580535379330438
+Training macaque,One-layer BRCNN,103,0.26153389688290796
+Training macaque,One-layer BRCNN,104,0.013295173132845523
+Training macaque,One-layer BRCNN,105,0.027822388440844375
+Training macaque,One-layer BRCNN,106,0.3147868369524161
+Training macaque,One-layer BRCNN,107,0.2437572837122238
+Training macaque,One-layer BRCNN,108,0.25306303132948305
+Training macaque,One-layer BRCNN,109,-0.4697725392534391
+Training macaque,One-layer BRCNN,110,-0.5182566083056129
+Training macaque,One-layer BRCNN,111,-0.5426572158594433
+Training macaque,One-layer BRCNN,112,-0.46530360458566367
+Training macaque,One-layer BRCNN,113,-0.008346365889871558
+Training macaque,One-layer BRCNN,114,-0.33895079348176865
+Training macaque,One-layer BRCNN,115,0.3401310482537501
+Training macaque,One-layer BRCNN,116,0.2839167685205396
+Training macaque,One-layer BRCNN,117,0.6176461290591773
+Training macaque,One-layer BRCNN,118,0.10978102561516047
+Training macaque,One-layer BRCNN,119,0.3578064939420088
+Training macaque,One-layer BRCNN,120,0.4292640605818963
+Training macaque,One-layer BRCNN,121,0.3071921746521262
+Training macaque,One-layer BRCNN,122,0.3370114972361362
+Training macaque,One-layer BRCNN,123,0.5665297387127568
+Training macaque,One-layer BRCNN,124,0.16643387277973018
+Training macaque,One-layer BRCNN,125,0.2436452432437442
+Training macaque,One-layer BRCNN,126,0.24345491706696318
+Training macaque,One-layer BRCNN,127,0.4940697090522115
+Training macaque,One-layer BRCNN,128,0.24578906557300442
+Training macaque,One-layer BRCNN,129,0.16036600148993932
+Training macaque,One-layer BRCNN,130,0.3505743051756803
+Training macaque,One-layer BRCNN,131,0.02467028018861636
+Training macaque,One-layer BRCNN,132,-0.09884473379725328
+Training macaque,One-layer BRCNN,133,0.39257717649109747
+Training macaque,One-layer BRCNN,134,-0.21047068584264428
+Training macaque,One-layer BRCNN,135,0.16614197461888852
+Training macaque,One-layer BRCNN,136,0.15058756910091228
+Training macaque,One-layer BRCNN,137,0.2503666459694464
+Training macaque,One-layer BRCNN,138,0.40312610818993394
+Training macaque,One-layer BRCNN,139,-0.05668495618960857
+Training macaque,One-layer BRCNN,140,0.4604107503652346
+Training macaque,One-layer BRCNN,141,0.043193002517530804
+Training macaque,One-layer BRCNN,142,-0.4053387409895483
+Training macaque,One-layer BRCNN,143,-0.08283502376912634
+Training macaque,One-layer BRCNN,144,-0.29011619191983706
+Training macaque,One-layer BRCNN,145,0.11521445196989129
+Training macaque,One-layer BRCNN,146,0.2768422574665315
+Training macaque,One-layer BRCNN,147,-0.20897477014349525
+Training macaque,One-layer BRCNN,148,0.04729637737823328
+Training macaque,One-layer BRCNN,149,-0.0013603649455558567
+Training macaque,One-layer BRCNN,150,0.4147090730944307
+Training macaque,One-layer BRCNN,151,0.26915572557963263
+Training macaque,One-layer BRCNN,152,-0.23381815199630424
+Training macaque,One-layer BRCNN,153,0.29492985373648206
+Training macaque,One-layer BRCNN,154,0.4683958925774231
+Training macaque,One-layer BRCNN,155,0.3312439751628783
+Training macaque,One-layer BRCNN,156,0.4418544867075443
+Training macaque,One-layer BRCNN,157,0.3864420481715342
+Training macaque,One-layer BRCNN,158,0.3438785552985923
+Training macaque,One-layer BRCNN,159,0.3110263187029975
+Training macaque,One-layer BRCNN,160,0.1508126345236069
+Training macaque,One-layer BRCNN,161,0.1176245803916707
+Training macaque,One-layer BRCNN,162,0.162585043164067
+Training macaque,One-layer BRCNN,163,-0.4744109770614379
+Training macaque,One-layer BRCNN,164,-0.25780415669447043
+Training macaque,One-layer BRCNN,165,0.37331612976652034
+Training macaque,One-layer BRCNN,166,0.3384790387283947
+Training macaque,One-layer BRCNN,167,-0.6023774697415128
+Training macaque,One-layer BRCNN,168,-0.3570418595661891
+Training macaque,One-layer BRCNN,169,0.2154608825420704
+Training macaque,One-layer BRCNN,170,0.5657690768623542
+Training macaque,One-layer BRCNN,171,0.17090889698111023
+Training macaque,One-layer BRCNN,172,0.44194507835849767
+Training macaque,One-layer BRCNN,173,0.37156665934649336
+Training macaque,One-layer BRCNN,174,0.2325451429622065
+Training macaque,One-layer BRCNN,175,0.2961704815299067
+Training macaque,One-layer BRCNN,176,0.31971215998584995
+Training macaque,One-layer BRCNN,177,0.21175494991092833
+Training macaque,One-layer BRCNN,178,0.6204400932194403
+Training macaque,One-layer BRCNN,179,0.2530560748109629
+Training macaque,One-layer BRCNN,180,-0.05088845716124149
+Training macaque,One-layer BRCNN,181,0.2533635094292486
+Training macaque,One-layer BRCNN,182,0.21048998504667946
+Training macaque,One-layer BRCNN,183,0.2876111915264124
+Training macaque,One-layer BRCNN,184,0.13776888488435388
+Training macaque,One-layer BRCNN,185,0.2993347145438197
+Training macaque,One-layer BRCNN,186,0.5314756480275173
+Training macaque,One-layer BRCNN,187,0.23979501112933876
+Training macaque,One-layer BRCNN,188,0.1312370413956927
+Training macaque,One-layer BRCNN,189,0.2140069592980651
+Training macaque,One-layer BRCNN,190,0.38539585664283776
+Training macaque,One-layer BRCNN,191,0.32505091715090906
+Training macaque,One-layer BRCNN,192,0.3206990134298541
+Training macaque,One-layer BRCNN,193,0.43429448773642915
+Training macaque,One-layer BRCNN,194,0.00913546506669231
+Training macaque,One-layer BRCNN,195,0.33441078590535556
+Training macaque,One-layer BRCNN,196,0.17439865442387945
+Training macaque,One-layer BRCNN,197,0.053972017193214365
+Training macaque,One-layer BRCNN,198,0.3194331323755614
+Training macaque,One-layer BRCNN,199,0.13060885250500756
+Training macaque,One-layer BRCNN,200,0.2135094571505276
+Training macaque,One-layer BRCNN,201,0.16426935377027127
+Training macaque,One-layer BRCNN,202,0.18144569551208753
+Training macaque,One-layer BRCNN,203,0.11138027499019242
+Training macaque,One-layer BRCNN,204,0.3965501902141831
+Training macaque,One-layer BRCNN,205,0.4134580415365203
+Training macaque,One-layer BRCNN,206,0.4735843297747097
+Training macaque,One-layer BRCNN,207,0.4107280068040824
+Training macaque,One-layer BRCNN,208,0.4360128111503105
+Training macaque,One-layer BRCNN,209,-0.5739289326479918
+Training macaque,One-layer BRCNN,210,0.4850647100696861
+Training macaque,One-layer BRCNN,211,0.4250017860447892
+Training macaque,One-layer BRCNN,212,0.4964935173086068
+Training macaque,One-layer BRCNN,213,-0.21552622921851808
+Training macaque,One-layer BRCNN,214,0.17287152708935546
+Training macaque,One-layer BRCNN,215,0.5939994484911324
+Training macaque,One-layer BRCNN,216,0.6021220003550851
+Training macaque,One-layer BRCNN,217,0.7545167957424482
+Training macaque,One-layer BRCNN,218,0.43585340478265844
+Training macaque,One-layer BRCNN,219,-0.02158169879403152
+Training macaque,One-layer BRCNN,220,0.6526130973509637
+Training macaque,One-layer BRCNN,221,0.463545853367485
+Training macaque,One-layer BRCNN,222,0.5607799563948692
+Training macaque,One-layer BRCNN,223,-0.0883171533216359
+Training macaque,One-layer BRCNN,224,0.5444599500477052
+Training macaque,One-layer BRCNN,225,0.6564859963244789
+Training macaque,One-layer BRCNN,226,0.5056847211576961
+Training macaque,One-layer BRCNN,227,0.5315166977305916
+Training macaque,One-layer BRCNN,228,0.4939569191010103
+Training macaque,One-layer BRCNN,229,0.4289041230177073
+Training macaque,One-layer BRCNN,230,-0.2138202342690965
+Training macaque,One-layer BRCNN,231,0.025476700999555454
+Training macaque,One-layer BRCNN,232,0.3031474548914736
+Training macaque,One-layer BRCNN,233,0.326087073154076
+Training macaque,One-layer BRCNN,234,0.10642851080235072
+Training macaque,One-layer BRCNN,235,0.13058127236758538
+Training macaque,One-layer BRCNN,236,0.2873893723234933
+Training macaque,One-layer BRCNN,237,0.23725976173719704
+Training macaque,Energy,0,0.6495896471039204
+Training macaque,Energy,1,0.3387012009294598
+Training macaque,Energy,2,0.21498319611195366
+Training macaque,Energy,3,0.5418562748289234
+Training macaque,Energy,4,0.37844594553240146
+Training macaque,Energy,5,0.5058414688337058
+Training macaque,Energy,6,0.053425866264055884
+Training macaque,Energy,7,0.4585291208942309
+Training macaque,Energy,8,0.7218986604524548
+Training macaque,Energy,9,0.086873298933684
+Training macaque,Energy,10,0.1531774285921522
+Training macaque,Energy,11,0.335098397489072
+Training macaque,Energy,12,0.1331827296369003
+Training macaque,Energy,13,0.05603489506043113
+Training macaque,Energy,14,0.40258997076045505
+Training macaque,Energy,15,0.46319750634020257
+Training macaque,Energy,16,0.46474240014859036
+Training macaque,Energy,17,0.6124494106102405
+Training macaque,Energy,18,0.7873519036313485
+Training macaque,Energy,19,0.7326453203594517
+Training macaque,Energy,20,0.304671525895378
+Training macaque,Energy,21,0.23108388462897722
+Training macaque,Energy,22,0.7140767751616819
+Training macaque,Energy,23,0.49842606746436585
+Training macaque,Energy,24,0.5245661980311002
+Training macaque,Energy,25,0.6088252960288643
+Training macaque,Energy,26,0.5962724695792009
+Training macaque,Energy,27,0.168825506720598
+Training macaque,Energy,28,0.537272545175715
+Training macaque,Energy,29,0.46148537874129947
+Training macaque,Energy,30,0.6211309623929798
+Training macaque,Energy,31,0.36231591601824187
+Training macaque,Energy,32,0.48490248710417444
+Training macaque,Energy,33,0.3155505571443694
+Training macaque,Energy,34,0.3435671232096658
+Training macaque,Energy,35,0.40771977814993604
+Training macaque,Energy,36,0.32361651498702515
+Training macaque,Energy,37,0.06351780827624483
+Training macaque,Energy,38,0.2007826181700896
+Training macaque,Energy,39,0.2601677200718012
+Training macaque,Energy,40,0.25557330993428984
+Training macaque,Energy,41,0.41889118642033196
+Training macaque,Energy,42,-0.15418998052299107
+Training macaque,Energy,43,0.5736290272907235
+Training macaque,Energy,44,0.39549222424996555
+Training macaque,Energy,45,0.2796412546112897
+Training macaque,Energy,46,0.40772526765562456
+Training macaque,Energy,47,0.4682478451370499
+Training macaque,Energy,48,0.07889208348993332
+Training macaque,Energy,49,0.4603491922718972
+Training macaque,Energy,50,0.30581854975858014
+Training macaque,Energy,51,0.5179226467833936
+Training macaque,Energy,52,0.6680138283009528
+Training macaque,Energy,53,0.14034000210034459
+Training macaque,Energy,54,0.6082049549382555
+Training macaque,Energy,55,0.26656410746933334
+Training macaque,Energy,56,0.6011716877048793
+Training macaque,Energy,57,0.17130708244529744
+Training macaque,Energy,58,0.308489586245705
+Training macaque,Energy,59,0.5856094008820704
+Training macaque,Energy,60,0.4702293187592854
+Training macaque,Energy,61,0.6778060348800194
+Training macaque,Energy,62,0.7329817578230811
+Training macaque,Energy,63,0.24185820068156605
+Training macaque,Energy,64,-0.00580981228782376
+Training macaque,Energy,65,0.17312556534717474
+Training macaque,Energy,66,-0.030552383688494916
+Training macaque,Energy,67,0.42828920314697116
+Training macaque,Energy,68,0.4034451385673029
+Training macaque,Energy,69,0.5528558404309655
+Training macaque,Energy,70,0.4126296142631772
+Training macaque,Energy,71,0.4937510901594367
+Training macaque,Energy,72,0.1981544468090084
+Training macaque,Energy,73,0.5814738520169305
+Training macaque,Energy,75,0.3292294454767151
+Training macaque,Energy,76,-0.008190043984916455
+Training macaque,Energy,77,0.046666448013494226
+Training macaque,Energy,78,-0.11216350540924849
+Training macaque,Energy,79,0.005948750118430748
+Training macaque,Energy,80,0.5753583708378058
+Training macaque,Energy,81,0.45927405191366627
+Training macaque,Energy,82,0.19839238245833468
+Training macaque,Energy,83,0.29952150809584
+Training macaque,Energy,84,0.0869761418833614
+Training macaque,Energy,85,0.06295812849792205
+Training macaque,Energy,86,0.45737183338516657
+Training macaque,Energy,87,0.5616843432070848
+Training macaque,Energy,88,0.1712882079633019
+Training macaque,Energy,89,0.4913511443775768
+Training macaque,Energy,90,0.2634829836053664
+Training macaque,Energy,91,0.43288071347751395
+Training macaque,Energy,92,0.41955171860713614
+Training macaque,Energy,93,0.4438432606020741
+Training macaque,Energy,94,0.4772866967019137
+Training macaque,Energy,95,0.6481011572099246
+Training macaque,Energy,96,-0.09464225459419374
+Training macaque,Energy,97,-0.1340143540274134
+Training macaque,Energy,98,0.11625438491873742
+Training macaque,Energy,99,0.4729731393426698
+Training macaque,Energy,100,0.3781028147117213
+Training macaque,Energy,101,-0.09470128078930568
+Training macaque,Energy,102,-0.011602905320669573
+Training macaque,Energy,103,0.5784465712995925
+Training macaque,Energy,104,-0.12579271194800368
+Training macaque,Energy,105,-0.10868010287275227
+Training macaque,Energy,106,0.3719671230064832
+Training macaque,Energy,107,-0.04676361826712405
+Training macaque,Energy,108,-0.06278492132657967
+Training macaque,Energy,109,0.6115378861288978
+Training macaque,Energy,110,0.29023460460386136
+Training macaque,Energy,111,0.6558733876341467
+Training macaque,Energy,112,0.4385634516942772
+Training macaque,Energy,113,0.8273593107039787
+Training macaque,Energy,114,0.015834744310080962
+Training macaque,Energy,115,0.42389805946930037
+Training macaque,Energy,116,-0.10511771622000374
+Training macaque,Energy,117,0.39305977961139305
+Training macaque,Energy,118,0.27944194549009455
+Training macaque,Energy,119,0.1171959565164946
+Training macaque,Energy,120,0.3661107947841573
+Training macaque,Energy,121,0.41426158663033186
+Training macaque,Energy,122,0.18859963906978702
+Training macaque,Energy,123,0.18360429318081173
+Training macaque,Energy,124,0.28551130151451043
+Training macaque,Energy,125,0.6749688401361833
+Training macaque,Energy,126,0.4618104539278313
+Training macaque,Energy,127,0.3215255530159992
+Training macaque,Energy,128,0.29575948758510173
+Training macaque,Energy,129,0.758050179190784
+Training macaque,Energy,130,0.3931312056796949
+Training macaque,Energy,131,-0.07682752485265146
+Training macaque,Energy,132,0.19979721770375947
+Training macaque,Energy,133,0.593830499520632
+Training macaque,Energy,134,0.018695330561289684
+Training macaque,Energy,135,-0.005893764531591249
+Training macaque,Energy,136,0.5964382883605583
+Training macaque,Energy,137,-0.1141307478224513
+Training macaque,Energy,138,0.44316457502269024
+Training macaque,Energy,139,0.2503424177515662
+Training macaque,Energy,140,0.3145589573130537
+Training macaque,Energy,141,0.057548291346634965
+Training macaque,Energy,142,-0.21580552881222745
+Training macaque,Energy,143,0.007338897595568498
+Training macaque,Energy,144,-0.1823840012034883
+Training macaque,Energy,145,0.08460662696379333
+Training macaque,Energy,146,0.4221011476755656
+Training macaque,Energy,147,0.5221869854185498
+Training macaque,Energy,148,0.06879108862153313
+Training macaque,Energy,149,0.4130970347725192
+Training macaque,Energy,150,0.6549346497392932
+Training macaque,Energy,151,0.17082767682497987
+Training macaque,Energy,152,0.11138778187565998
+Training macaque,Energy,153,0.6856241788496872
+Training macaque,Energy,154,0.41409143833317835
+Training macaque,Energy,155,0.3510702244973108
+Training macaque,Energy,156,0.5306100986485193
+Training macaque,Energy,157,0.5763359836834998
+Training macaque,Energy,158,0.0701782891316003
+Training macaque,Energy,159,0.04205355156722133
+Training macaque,Energy,160,0.12595657146375724
+Training macaque,Energy,161,0.27536344673875945
+Training macaque,Energy,162,0.33603741594109005
+Training macaque,Energy,163,0.19640390717864636
+Training macaque,Energy,164,0.3284772036033799
+Training macaque,Energy,165,0.32675700953294434
+Training macaque,Energy,166,0.6500372531836138
+Training macaque,Energy,167,0.46769259770434085
+Training macaque,Energy,168,-0.06769566930956364
+Training macaque,Energy,169,0.5590416738278342
+Training macaque,Energy,170,0.20625766003234117
+Training macaque,Energy,171,0.6822730371729189
+Training macaque,Energy,172,0.4604991559108743
+Training macaque,Energy,173,0.6923429670365173
+Training macaque,Energy,174,0.6926904567420329
+Training macaque,Energy,175,0.5127770405592368
+Training macaque,Energy,176,0.409952715180695
+Training macaque,Energy,177,0.17987860550875145
+Training macaque,Energy,178,0.5349625749618739
+Training macaque,Energy,179,0.5544418636488256
+Training macaque,Energy,180,0.08763377721413904
+Training macaque,Energy,181,0.4534427540319017
+Training macaque,Energy,182,0.5214032863704497
+Training macaque,Energy,183,0.7124365981538153
+Training macaque,Energy,184,0.31164526699384143
+Training macaque,Energy,185,0.48962383760437067
+Training macaque,Energy,186,-0.2500706888064608
+Training macaque,Energy,187,0.49938184960936804
+Training macaque,Energy,188,0.5062757927929666
+Training macaque,Energy,189,0.635432931411943
+Training macaque,Energy,190,0.4881140280543637
+Training macaque,Energy,191,0.764777080207531
+Training macaque,Energy,192,0.35400345573010844
+Training macaque,Energy,193,0.22710180553976192
+Training macaque,Energy,194,0.3382299518655657
+Training macaque,Energy,195,0.5326380754640082
+Training macaque,Energy,196,0.22258376725676188
+Training macaque,Energy,197,0.35020568304577276
+Training macaque,Energy,198,0.574450021461804
+Training macaque,Energy,199,0.6024532993634706
+Training macaque,Energy,200,0.23448427799501134
+Training macaque,Energy,201,0.42995239906483484
+Training macaque,Energy,202,0.37316971396157267
+Training macaque,Energy,203,0.4728869386298984
+Training macaque,Energy,204,0.6267516855378804
+Training macaque,Energy,205,0.44675349440202505
+Training macaque,Energy,206,0.6006583473980245
+Training macaque,Energy,207,0.6497167875280438
+Training macaque,Energy,208,0.48340740423632805
+Training macaque,Energy,209,-0.35637326767744565
+Training macaque,Energy,210,0.47096597846245836
+Training macaque,Energy,211,0.691303282964363
+Training macaque,Energy,212,0.4958388596988168
+Training macaque,Energy,213,-0.171543148646717
+Training macaque,Energy,214,0.7909179679167303
+Training macaque,Energy,215,0.5155860619874718
+Training macaque,Energy,216,0.4099222068826672
+Training macaque,Energy,217,0.03266492172840392
+Training macaque,Energy,218,0.5763966523871694
+Training macaque,Energy,219,0.5326922702766369
+Training macaque,Energy,220,0.5636024027273976
+Training macaque,Energy,221,0.22040783522602891
+Training macaque,Energy,222,0.47315575302299245
+Training macaque,Energy,223,0.2244716855037796
+Training macaque,Energy,224,0.01031280408206618
+Training macaque,Energy,225,0.3238319895214809
+Training macaque,Energy,226,0.4077618917362591
+Training macaque,Energy,227,0.5677012006578264
+Training macaque,Energy,228,0.5846714352937921
+Training macaque,Energy,229,0.038763159118165934
+Training macaque,Energy,230,0.06534584796578721
+Training macaque,Energy,231,0.040711346469385255
+Training macaque,Energy,232,0.6449383857174136
+Training macaque,Energy,233,0.5372296003694704
+Training macaque,Energy,234,0.22651549849651154
+Training macaque,Energy,235,0.19497265176295772
+Training macaque,Energy,236,0.7185762507671045
+Training macaque,Energy,237,0.09786025116393202
+Training macaque,BCNN,0,0.5049199946299675
+Training macaque,BCNN,1,0.255857339330932
+Training macaque,BCNN,2,0.30986052785971246
+Training macaque,BCNN,3,0.5925217961799478
+Training macaque,BCNN,4,0.3484275070404648
+Training macaque,BCNN,5,0.5428948883678665
+Training macaque,BCNN,6,-0.21390044138921338
+Training macaque,BCNN,7,0.5926905604486093
+Training macaque,BCNN,8,0.4089212090155944
+Training macaque,BCNN,9,0.2607851113406133
+Training macaque,BCNN,10,0.22227979997393563
+Training macaque,BCNN,11,0.385902453236912
+Training macaque,BCNN,12,0.04724713254989852
+Training macaque,BCNN,13,0.2138005968454912
+Training macaque,BCNN,14,0.5737747014128884
+Training macaque,BCNN,15,0.4287236061450434
+Training macaque,BCNN,16,0.7110887956810202
+Training macaque,BCNN,17,0.2892903909162512
+Training macaque,BCNN,18,0.567676221429153
+Training macaque,BCNN,19,0.48325832512520234
+Training macaque,BCNN,20,0.6565446203507789
+Training macaque,BCNN,21,0.1268649573579468
+Training macaque,BCNN,22,0.6984509003483534
+Training macaque,BCNN,23,0.8543665528460318
+Training macaque,BCNN,24,0.2176891608403965
+Training macaque,BCNN,25,0.4357887535444641
+Training macaque,BCNN,26,0.8195186955121007
+Training macaque,BCNN,27,0.34852519833295215
+Training macaque,BCNN,28,0.38146335521033614
+Training macaque,BCNN,29,0.3338269405873494
+Training macaque,BCNN,30,0.7400732780702183
+Training macaque,BCNN,31,0.4593812862746856
+Training macaque,BCNN,32,0.5911981735498926
+Training macaque,BCNN,33,0.2634685272328216
+Training macaque,BCNN,34,0.7109947507922144
+Training macaque,BCNN,35,0.590062546502237
+Training macaque,BCNN,36,0.14499664922228225
+Training macaque,BCNN,37,-0.2746714338101047
+Training macaque,BCNN,38,0.6490992326898778
+Training macaque,BCNN,39,0.590240989716687
+Training macaque,BCNN,40,0.5229046463127398
+Training macaque,BCNN,41,0.5124954008123676
+Training macaque,BCNN,42,0.18065818155727006
+Training macaque,BCNN,43,0.3731101239585622
+Training macaque,BCNN,44,0.32231806513802164
+Training macaque,BCNN,45,0.6860282195407825
+Training macaque,BCNN,46,0.35518630836816845
+Training macaque,BCNN,47,0.22755702432303967
+Training macaque,BCNN,48,-0.07887256081641783
+Training macaque,BCNN,49,0.7809048783205661
+Training macaque,BCNN,50,0.6967476754531781
+Training macaque,BCNN,51,0.40691815546684945
+Training macaque,BCNN,52,0.32931667432647627
+Training macaque,BCNN,53,0.3815422563452104
+Training macaque,BCNN,54,0.6872329594750438
+Training macaque,BCNN,55,0.28119233853677994
+Training macaque,BCNN,56,0.891611971809649
+Training macaque,BCNN,57,0.08240491616824351
+Training macaque,BCNN,58,0.44153219582578274
+Training macaque,BCNN,59,0.5320261967252574
+Training macaque,BCNN,60,0.4401256832173228
+Training macaque,BCNN,61,0.6514541989161111
+Training macaque,BCNN,62,0.6735648846752804
+Training macaque,BCNN,63,0.6230303373149431
+Training macaque,BCNN,64,-0.12547574460097757
+Training macaque,BCNN,65,-0.05312932321586753
+Training macaque,BCNN,66,-0.32455437492451183
+Training macaque,BCNN,67,0.10752021082161906
+Training macaque,BCNN,68,0.49529239514915935
+Training macaque,BCNN,69,0.7517581697717215
+Training macaque,BCNN,70,0.08601404742263191
+Training macaque,BCNN,71,0.6847702183559735
+Training macaque,BCNN,72,0.04151304630114396
+Training macaque,BCNN,73,0.6899381186535379
+Training macaque,BCNN,75,-0.18684311890053812
+Training macaque,BCNN,76,-0.4591928548964433
+Training macaque,BCNN,77,-0.2778284549161805
+Training macaque,BCNN,78,0.3350488025603216
+Training macaque,BCNN,79,0.22813824169561125
+Training macaque,BCNN,80,0.20685050688106468
+Training macaque,BCNN,81,0.567594207605085
+Training macaque,BCNN,82,-0.2011290391493165
+Training macaque,BCNN,83,0.46971303485211835
+Training macaque,BCNN,84,0.3489390127056734
+Training macaque,BCNN,85,-0.17208328853852892
+Training macaque,BCNN,86,0.2547854859936252
+Training macaque,BCNN,87,0.3332882772152452
+Training macaque,BCNN,88,-0.16157697848120306
+Training macaque,BCNN,89,0.44294367526852646
+Training macaque,BCNN,90,0.045380913686055124
+Training macaque,BCNN,91,0.2042802228997543
+Training macaque,BCNN,92,0.1758331133147749
+Training macaque,BCNN,93,0.10872620946938895
+Training macaque,BCNN,94,0.20222073455779296
+Training macaque,BCNN,95,0.6846212579369451
+Training macaque,BCNN,96,0.08703175548752914
+Training macaque,BCNN,97,-0.2733228012402934
+Training macaque,BCNN,98,-0.25646754819826256
+Training macaque,BCNN,99,0.5993507238691406
+Training macaque,BCNN,100,0.584771788605358
+Training macaque,BCNN,101,-0.31193334200647516
+Training macaque,BCNN,102,-0.05658279606485335
+Training macaque,BCNN,103,0.4761871127160152
+Training macaque,BCNN,104,0.11099857890554617
+Training macaque,BCNN,105,-0.0035616939551398755
+Training macaque,BCNN,106,0.2676429076833893
+Training macaque,BCNN,107,0.19856994086092708
+Training macaque,BCNN,108,-0.0404073195702382
+Training macaque,BCNN,109,0.30342140050289707
+Training macaque,BCNN,110,0.1726796327301047
+Training macaque,BCNN,111,0.36805862238355147
+Training macaque,BCNN,112,0.10856621273822102
+Training macaque,BCNN,113,0.6166498887934014
+Training macaque,BCNN,114,-0.41917248934287826
+Training macaque,BCNN,115,0.7921868123551212
+Training macaque,BCNN,116,0.05624926057134812
+Training macaque,BCNN,117,0.5496430246169655
+Training macaque,BCNN,118,0.1507222029505009
+Training macaque,BCNN,119,0.20125756543136686
+Training macaque,BCNN,120,0.6928270489505719
+Training macaque,BCNN,121,0.266428976578458
+Training macaque,BCNN,122,0.7151370039834768
+Training macaque,BCNN,123,0.3578349335211189
+Training macaque,BCNN,124,0.3795235433571764
+Training macaque,BCNN,125,0.43097278131657046
+Training macaque,BCNN,126,0.5024837573924453
+Training macaque,BCNN,127,0.5838039737290718
+Training macaque,BCNN,128,0.38093859086729187
+Training macaque,BCNN,129,0.5201455953318244
+Training macaque,BCNN,130,0.6776126232056301
+Training macaque,BCNN,131,-0.06330556240665783
+Training macaque,BCNN,132,-0.13546849750315826
+Training macaque,BCNN,133,0.5481144360927404
+Training macaque,BCNN,134,-0.21424961822714764
+Training macaque,BCNN,135,0.2834708092677991
+Training macaque,BCNN,136,0.7601540659712573
+Training macaque,BCNN,137,0.27171528067173706
+Training macaque,BCNN,138,0.6461590329367248
+Training macaque,BCNN,139,0.14842867516046399
+Training macaque,BCNN,140,0.5936805426676076
+Training macaque,BCNN,141,0.25477124261611384
+Training macaque,BCNN,142,-0.5279949253754678
+Training macaque,BCNN,143,-0.12450289835229922
+Training macaque,BCNN,144,-0.6518568639537818
+Training macaque,BCNN,145,-0.10689507239932756
+Training macaque,BCNN,146,0.6360432848571773
+Training macaque,BCNN,147,0.8457977383906428
+Training macaque,BCNN,148,0.01927676602797806
+Training macaque,BCNN,149,0.6053959410805221
+Training macaque,BCNN,150,0.6780566865532532
+Training macaque,BCNN,151,0.3063371976187349
+Training macaque,BCNN,152,-0.025707227356897733
+Training macaque,BCNN,153,0.6619526699309004
+Training macaque,BCNN,154,0.6466747240865587
+Training macaque,BCNN,155,0.6539439927800871
+Training macaque,BCNN,156,0.7587464537367558
+Training macaque,BCNN,157,0.4949461022464553
+Training macaque,BCNN,158,0.4492150396097421
+Training macaque,BCNN,159,0.3701383953334279
+Training macaque,BCNN,160,0.39914653791111304
+Training macaque,BCNN,161,0.25153193580997657
+Training macaque,BCNN,162,0.4691057890167409
+Training macaque,BCNN,163,-0.0026776934758071884
+Training macaque,BCNN,164,-0.0012125175534269698
+Training macaque,BCNN,165,0.5794874068077034
+Training macaque,BCNN,166,0.7157149978401733
+Training macaque,BCNN,167,0.1586481771307025
+Training macaque,BCNN,168,-0.08001672592937413
+Training macaque,BCNN,169,0.5016707289173975
+Training macaque,BCNN,170,0.3385667439218938
+Training macaque,BCNN,171,0.3431140172984453
+Training macaque,BCNN,172,0.47407567621571106
+Training macaque,BCNN,173,0.3860484314565629
+Training macaque,BCNN,174,0.5929905669715327
+Training macaque,BCNN,175,0.5327966848569571
+Training macaque,BCNN,176,0.1807782663463457
+Training macaque,BCNN,177,0.49704429414387813
+Training macaque,BCNN,178,0.6914151269257699
+Training macaque,BCNN,179,0.3378991444758881
+Training macaque,BCNN,180,0.1856511022562949
+Training macaque,BCNN,181,0.5135228560090587
+Training macaque,BCNN,182,0.6439382801429105
+Training macaque,BCNN,183,0.6381217920714829
+Training macaque,BCNN,184,0.3933625569267888
+Training macaque,BCNN,185,0.5638961393330941
+Training macaque,BCNN,186,0.06054580876439687
+Training macaque,BCNN,187,0.36666125418894646
+Training macaque,BCNN,188,0.2292716260297422
+Training macaque,BCNN,189,0.34029978223604945
+Training macaque,BCNN,190,0.7999374386240063
+Training macaque,BCNN,191,0.5901704469887326
+Training macaque,BCNN,192,0.7362431562309739
+Training macaque,BCNN,193,0.43686857882360486
+Training macaque,BCNN,194,0.5038578296678734
+Training macaque,BCNN,195,0.584688796509539
+Training macaque,BCNN,196,0.36488251445571557
+Training macaque,BCNN,197,0.20130421909275373
+Training macaque,BCNN,198,0.5038037554188655
+Training macaque,BCNN,199,0.7067781259179658
+Training macaque,BCNN,200,0.33937290856848606
+Training macaque,BCNN,201,-0.0329440935490974
+Training macaque,BCNN,202,0.056065479953315296
+Training macaque,BCNN,203,0.681895470663846
+Training macaque,BCNN,204,0.44977521838323403
+Training macaque,BCNN,205,0.6255539344771517
+Training macaque,BCNN,206,0.6945159078285104
+Training macaque,BCNN,207,0.7522892905860281
+Training macaque,BCNN,208,0.6238596562927936
+Training macaque,BCNN,209,-0.6145806358318745
+Training macaque,BCNN,210,0.48380325310487493
+Training macaque,BCNN,211,0.277247272656475
+Training macaque,BCNN,212,0.717856173472206
+Training macaque,BCNN,213,-0.33157880518678173
+Training macaque,BCNN,214,0.27405376986442526
+Training macaque,BCNN,215,0.5861045064382263
+Training macaque,BCNN,216,0.6464967158151985
+Training macaque,BCNN,217,0.2007577286670382
+Training macaque,BCNN,218,0.6149656596596007
+Training macaque,BCNN,219,0.306304945164011
+Training macaque,BCNN,220,0.6255518672938464
+Training macaque,BCNN,221,0.45802745777142906
+Training macaque,BCNN,222,0.570879527851408
+Training macaque,BCNN,223,0.029869395384792604
+Training macaque,BCNN,224,0.05800574393895696
+Training macaque,BCNN,225,0.5770691229758005
+Training macaque,BCNN,226,0.7777562522859581
+Training macaque,BCNN,227,0.6922032928002358
+Training macaque,BCNN,228,0.7927753481388979
+Training macaque,BCNN,229,0.3288213164944157
+Training macaque,BCNN,230,0.10144037834666433
+Training macaque,BCNN,231,0.07371940055704415
+Training macaque,BCNN,232,0.6383295508538313
+Training macaque,BCNN,233,0.7659159952314594
+Training macaque,BCNN,234,0.08037255778157713
+Training macaque,BCNN,235,0.21824268792675727
+Training macaque,BCNN,236,0.5770943850009377
+Training macaque,BCNN,237,0.16643868501476336
+Held-out macaque,BRCNN,0,0.6750019255595275
+Held-out macaque,BRCNN,1,0.6827800796046202
+Held-out macaque,BRCNN,2,0.7750628465886671
+Held-out macaque,BRCNN,3,0.5725421207371209
+Held-out macaque,BRCNN,4,0.5786604255568767
+Held-out macaque,BRCNN,5,0.637436719826106
+Held-out macaque,BRCNN,6,0.5512542832754708
+Held-out macaque,BRCNN,7,0.4703322312764223
+Held-out macaque,BRCNN,8,0.08122344262557658
+Held-out macaque,BRCNN,9,0.33505607512299357
+Held-out macaque,BRCNN,10,0.3726306582233902
+Held-out macaque,BRCNN,11,0.8085488487172248
+Held-out macaque,BRCNN,12,0.8313286249772613
+Held-out macaque,BRCNN,13,0.4970462052544486
+Held-out macaque,BRCNN,14,0.5073857476558544
+Held-out macaque,BRCNN,15,0.31905820438280813
+Held-out macaque,BRCNN,16,0.37899701462385993
+Held-out macaque,BRCNN,17,0.780475670098328
+Held-out macaque,BRCNN,18,0.6881594902442705
+Held-out macaque,BRCNN,19,0.23535919280348996
+Held-out macaque,BRCNN,20,0.8188441199119428
+Held-out macaque,BRCNN,21,0.5009563498147602
+Held-out macaque,BRCNN,22,0.24160020703340176
+Held-out macaque,BRCNN,23,0.7669446270873714
+Held-out macaque,BRCNN,24,0.5367795114416501
+Held-out macaque,BRCNN,25,0.5030648744776068
+Held-out macaque,BRCNN,26,0.02721521021834917
+Held-out macaque,BRCNN,27,0.45501257406011575
+Held-out macaque,BRCNN,28,0.5195235592701317
+Held-out macaque,BRCNN,29,0.43011953557362664
+Held-out macaque,BRCNN,30,0.38505221811987056
+Held-out macaque,BRCNN,31,0.6465089072044136
+Held-out macaque,BRCNN,32,0.06748076642962893
+Held-out macaque,BRCNN,33,0.5417711360875992
+Held-out macaque,BRCNN,34,0.12207939209490082
+Held-out macaque,BRCNN,35,0.3681911435334481
+Held-out macaque,BRCNN,36,0.8112464247350872
+Held-out macaque,BRCNN,37,0.7156944977454872
+Held-out macaque,BRCNN,38,0.7295234481549316
+Held-out macaque,BRCNN,39,0.6254899522739129
+Held-out macaque,BRCNN,40,0.02703096300510987
+Held-out macaque,BRCNN,41,0.6700951807783022
+Held-out macaque,BRCNN,42,0.467176185708579
+Held-out macaque,BRCNN,43,0.43493331702778987
+Held-out macaque,BRCNN,44,0.4056814580114514
+Held-out macaque,BRCNN,45,0.49754416812630436
+Held-out macaque,BRCNN,46,0.6500166404301263
+Held-out macaque,BRCNN,47,0.485044156551115
+Held-out macaque,BRCNN,48,0.7589633674284949
+Held-out macaque,BRCNN,49,0.0669145846865721
+Held-out macaque,BRCNN,50,0.612307177337914
+Held-out macaque,BRCNN,51,0.1653397288433187
+Held-out macaque,BRCNN,52,0.5297539303933597
+Held-out macaque,BRCNN,53,0.47413574880655374
+Held-out macaque,BRCNN,54,0.8034210804431436
+Held-out macaque,BRCNN,55,0.8063392922585084
+Held-out macaque,BRCNN,56,0.53994164713809
+Held-out macaque,BRCNN,57,0.8021297759338651
+Held-out macaque,BRCNN,58,0.03600943500949523
+Held-out macaque,BRCNN,59,0.5545456077251457
+Held-out macaque,BRCNN,60,0.8420287965596496
+Held-out macaque,BRCNN,61,0.7898279020244064
+Held-out macaque,BRCNN,62,0.45143425120769975
+Held-out macaque,BRCNN,63,0.4526766561520894
+Held-out macaque,BRCNN,64,0.36781674330293385
+Held-out macaque,BRCNN,65,0.7236502201565731
+Held-out macaque,BRCNN,66,0.7981749051153051
+Held-out macaque,BRCNN,67,0.6335575116848114
+Held-out macaque,BRCNN,68,0.5259922119256979
+Held-out macaque,BRCNN,69,0.7495132942328379
+Held-out macaque,BRCNN,70,0.5704659709956165
+Held-out macaque,BRCNN,71,0.6645817504956845
+Held-out macaque,BRCNN,72,-0.28438636975202547
+Held-out macaque,BRCNN,73,0.22032040874071163
+Held-out macaque,BRCNN,74,0.7474928257699055
+Held-out macaque,BRCNN,75,0.0652440416244035
+Held-out macaque,BRCNN,76,0.22631638368410123
+Held-out macaque,BRCNN,77,0.0731561136062217
+Held-out macaque,BRCNN,78,0.7246941935048264
+Held-out macaque,BRCNN,79,0.5326361071277211
+Held-out macaque,BRCNN,80,0.1472669077678127
+Held-out macaque,BRCNN,81,0.6129635839356188
+Held-out macaque,BRCNN,82,0.29761696380546077
+Held-out macaque,BRCNN,83,0.690283406248114
+Held-out macaque,BRCNN,84,0.549531035328354
+Held-out macaque,BRCNN,85,0.5060714735790219
+Held-out macaque,BRCNN,86,0.3214559332373979
+Held-out macaque,BRCNN,87,0.28606123801420247
+Held-out macaque,BRCNN,88,0.4429018415648978
+Held-out macaque,BRCNN,89,0.3041871088433088
+Held-out macaque,BRCNN,90,0.6144112366257749
+Held-out macaque,BRCNN,91,0.5076123906642697
+Held-out macaque,BRCNN,92,0.6620949067956098
+Held-out macaque,BRCNN,93,-0.26340024083224856
+Held-out macaque,BRCNN,94,0.34336256101055335
+Held-out macaque,BRCNN,95,-0.22056923987457883
+Held-out macaque,BRCNN,96,-0.05917301449141438
+Held-out macaque,BRCNN,97,0.38177368168466175
+Held-out macaque,BRCNN,98,0.019845630945060852
+Held-out macaque,BRCNN,99,-0.21559706624732586
+Held-out macaque,BRCNN,100,-0.3562257866909427
+Held-out macaque,BRCNN,101,0.5366815761892609
+Held-out macaque,BRCNN,102,0.3112087745831536
+Held-out macaque,BRCNN,103,0.6331078214336114
+Held-out macaque,BRCNN,104,0.8529867776635749
+Held-out macaque,BRCNN,105,0.5505186272778022
+Held-out macaque,BRCNN,106,-0.10561752647895283
+Held-out macaque,BRCNN,107,0.437576199158343
+Held-out macaque,BRCNN,108,0.10230169691535122
+Held-out macaque,BRCNN,109,0.40331907427470365
+Held-out macaque,BRCNN,110,0.1878950454991215
+Held-out macaque,BRCNN,111,0.643358151384637
+Held-out macaque,BRCNN,112,0.4017482131139688
+Held-out macaque,BRCNN,113,0.005343024360842922
+Held-out macaque,BRCNN,114,0.4147862662955222
+Held-out macaque,BRCNN,115,-0.22189798849808934
+Held-out macaque,BRCNN,116,0.09726844989332832
+Held-out macaque,BRCNN,117,0.5897335357435378
+Held-out macaque,BRCNN,118,0.6546236237584608
+Held-out macaque,BRCNN,119,0.5566674342273704
+Held-out macaque,BRCNN,120,0.4001230189681793
+Held-out macaque,BRCNN,121,0.6658634277616694
+Held-out macaque,BRCNN,122,0.28225992192522786
+Held-out macaque,BRCNN,123,0.7363622619599012
+Held-out macaque,BRCNN,124,0.56334023072742
+Held-out macaque,BRCNN,125,0.20501367503841209
+Held-out macaque,BRCNN,126,0.8221062993828696
+Held-out macaque,BRCNN,127,0.3699743839366757
+Held-out macaque,BRCNN,128,0.10268211686498901
+Held-out macaque,BRCNN,129,0.08145997138928505
+Held-out macaque,BRCNN,130,0.0739863752827355
+Held-out macaque,BRCNN,131,0.7171791528628605
+Held-out macaque,BRCNN,132,0.8131975557750089
+Held-out macaque,BRCNN,133,0.500865544418814
+Held-out macaque,BRCNN,134,0.25250180274760775
+Held-out macaque,BRCNN,135,0.5673075817237672
+Held-out macaque,BRCNN,136,-0.3591198406105771
+Held-out macaque,BRCNN,137,0.012016845887917838
+Held-out macaque,BRCNN,138,0.40252575360010867
+Held-out macaque,BRCNN,139,0.42320623192979206
+Held-out macaque,BRCNN,140,0.5299625220526565
+Held-out macaque,BRCNN,141,0.4340242661028841
+Held-out macaque,BRCNN,142,0.4020301902239954
+Held-out macaque,BRCNN,143,0.3419886528676802
+Held-out macaque,BRCNN,144,0.25800314083713277
+Held-out macaque,BRCNN,145,0.615540513756252
+Held-out macaque,BRCNN,146,0.7244861156141937
+Held-out macaque,BRCNN,147,0.7494455910328202
+Held-out macaque,BRCNN,148,0.252515279890303
+Held-out macaque,BRCNN,149,0.6466810869347644
+Held-out macaque,BRCNN,150,0.30647907972683547
+Held-out macaque,BRCNN,151,0.1699153558023356
+Held-out macaque,BRCNN,152,0.24217514254431988
+Held-out macaque,BRCNN,153,-0.1705739634311881
+Held-out macaque,BRCNN,154,-0.266951452176588
+Held-out macaque,BRCNN,155,0.04388492952728954
+Held-out macaque,BRCNN,156,0.5241737343573439
+Held-out macaque,BRCNN,157,0.5222077864453442
+Held-out macaque,BRCNN,158,0.6961168547103658
+Held-out macaque,BRCNN,159,0.8737194729818937
+Held-out macaque,BRCNN,160,-0.1070852910532819
+Held-out macaque,BRCNN,161,0.004073823240866559
+Held-out macaque,BRCNN,162,0.23710840900524613
+Held-out macaque,BRCNN,163,-0.2621860937281007
+Held-out macaque,BRCNN,164,0.656188987123042
+Held-out macaque,BRCNN,165,0.5672041416789502
+Held-out macaque,BRCNN,166,-0.19962660354568323
+Held-out macaque,BRCNN,167,0.2514368631646582
+Held-out macaque,BRCNN,168,0.6612146751570344
+Held-out macaque,BRCNN,169,0.4593656795711282
+Held-out macaque,BRCNN,170,-0.08995781891713762
+Held-out macaque,BRCNN,171,0.6593621973342009
+Held-out macaque,BRCNN,172,0.6699044306039321
+Held-out macaque,BRCNN,173,0.05153785552659235
+Held-out macaque,BRCNN,174,0.2902556387670692
+Held-out macaque,BRCNN,175,-0.27259030025812225
+Held-out macaque,BRCNN,176,0.7010927243266082
+Held-out macaque,BRCNN,177,0.34390697708578455
+Held-out macaque,BRCNN,178,0.08435695350986336
+Held-out macaque,BRCNN,179,-0.1854270940000374
+Held-out macaque,BRCNN,180,0.3385766686804769
+Held-out macaque,BRCNN,181,0.5387163424469913
+Held-out macaque,BRCNN,182,0.4456283016110918
+Held-out macaque,BRCNN,183,0.19533055942977412
+Held-out macaque,BRCNN,184,0.5616337168610963
+Held-out macaque,BRCNN,185,0.6592167214346812
+Held-out macaque,BRCNN,186,0.14405625818930456
+Held-out macaque,BRCNN,187,0.11703188329568882
+Held-out macaque,BRCNN,188,-0.10607886053368483
+Held-out macaque,BRCNN,189,0.6112582842948161
+Held-out macaque,BRCNN,190,0.4862624111019476
+Held-out macaque,BRCNN,191,0.7846749189412646
+Held-out macaque,BRCNN,192,0.33021048535621333
+Held-out macaque,BRCNN,193,-0.022990565161755766
+Held-out macaque,BRCNN,194,0.5406309659871296
+Held-out macaque,BRCNN,195,0.30869983000583695
+Held-out macaque,BRCNN,196,0.4453124259887829
+Held-out macaque,BRCNN,197,0.3528791741585326
+Held-out macaque,BRCNN,198,0.28580254694503904
+Held-out macaque,BRCNN,199,0.7538830256578846
+Held-out macaque,BRCNN,200,0.568248893999095
+Held-out macaque,BRCNN,201,0.38484584694688995
+Held-out macaque,BRCNN,202,0.5194345208023581
+Held-out macaque,BRCNN,203,0.5215740142084588
+Held-out macaque,BRCNN,204,0.7771889217872304
+Held-out macaque,BRCNN,205,0.026947006567063635
+Held-out macaque,BRCNN,206,0.0740535128445863
+Held-out macaque,BRCNN,207,0.6117719211553633
+Held-out macaque,BRCNN,208,0.0916582381814021
+Held-out macaque,BRCNN,209,0.425004380850324
+Held-out macaque,BRCNN,210,0.19200344805104153
+Held-out macaque,BRCNN,211,-0.13907668878113816
+Held-out macaque,BRCNN,212,0.44863964306590426
+Held-out macaque,BRCNN,213,0.6828005743116161
+Held-out macaque,BRCNN,214,0.27797207639244104
+Held-out macaque,BRCNN,215,0.04284095795153126
+Held-out macaque,BRCNN,216,0.6862135110796157
+Held-out macaque,BRCNN,217,0.6682158208208331
+Held-out macaque,BRCNN,218,0.5029202848667742
+Held-out macaque,BRCNN,219,0.6305414126378539
+Held-out macaque,One-layer BRCNN,0,0.17111466356817331
+Held-out macaque,One-layer BRCNN,1,0.1725671257525268
+Held-out macaque,One-layer BRCNN,2,0.14369811330464824
+Held-out macaque,One-layer BRCNN,3,0.5980288513434284
+Held-out macaque,One-layer BRCNN,4,0.46796394444556083
+Held-out macaque,One-layer BRCNN,5,0.2978984099625436
+Held-out macaque,One-layer BRCNN,6,0.2024644053837947
+Held-out macaque,One-layer BRCNN,7,0.3503047484887543
+Held-out macaque,One-layer BRCNN,8,-0.05373645309918054
+Held-out macaque,One-layer BRCNN,9,0.13918782558314288
+Held-out macaque,One-layer BRCNN,10,0.4047628134791228
+Held-out macaque,One-layer BRCNN,11,0.2857655109412586
+Held-out macaque,One-layer BRCNN,12,0.12025604076729506
+Held-out macaque,One-layer BRCNN,13,-0.06469158231558432
+Held-out macaque,One-layer BRCNN,14,0.0705885380132143
+Held-out macaque,One-layer BRCNN,15,0.012131576538218771
+Held-out macaque,One-layer BRCNN,16,0.5486655051933419
+Held-out macaque,One-layer BRCNN,17,0.10919426672846196
+Held-out macaque,One-layer BRCNN,18,-6.400183311918471e-05
+Held-out macaque,One-layer BRCNN,19,-0.10842026919061841
+Held-out macaque,One-layer BRCNN,20,0.06672304236381246
+Held-out macaque,One-layer BRCNN,21,0.0708735263676606
+Held-out macaque,One-layer BRCNN,22,0.4962327307065564
+Held-out macaque,One-layer BRCNN,23,0.6080681733258049
+Held-out macaque,One-layer BRCNN,24,0.19214123399373217
+Held-out macaque,One-layer BRCNN,25,0.5946793177969255
+Held-out macaque,One-layer BRCNN,26,-0.38112923323631165
+Held-out macaque,One-layer BRCNN,27,-0.10022265109800776
+Held-out macaque,One-layer BRCNN,28,-0.022036853961711053
+Held-out macaque,One-layer BRCNN,29,0.38013489888507285
+Held-out macaque,One-layer BRCNN,30,0.8121042543977169
+Held-out macaque,One-layer BRCNN,31,0.2669498499416313
+Held-out macaque,One-layer BRCNN,32,-0.35101185141457625
+Held-out macaque,One-layer BRCNN,33,0.23699700955445793
+Held-out macaque,One-layer BRCNN,34,-0.17654582283156223
+Held-out macaque,One-layer BRCNN,35,-0.09169670424191803
+Held-out macaque,One-layer BRCNN,36,0.15704519407364748
+Held-out macaque,One-layer BRCNN,37,0.0841542836097026
+Held-out macaque,One-layer BRCNN,38,0.3173031823811781
+Held-out macaque,One-layer BRCNN,39,0.29785793507466074
+Held-out macaque,One-layer BRCNN,40,-0.3963334652187907
+Held-out macaque,One-layer BRCNN,41,0.6407804070298374
+Held-out macaque,One-layer BRCNN,42,-0.06403253963264235
+Held-out macaque,One-layer BRCNN,43,0.24835963845386544
+Held-out macaque,One-layer BRCNN,44,0.4909850146508165
+Held-out macaque,One-layer BRCNN,45,0.21450138506790017
+Held-out macaque,One-layer BRCNN,46,0.44039181598156457
+Held-out macaque,One-layer BRCNN,47,0.5262168809271147
+Held-out macaque,One-layer BRCNN,48,0.36326384575647647
+Held-out macaque,One-layer BRCNN,49,0.08462015981127828
+Held-out macaque,One-layer BRCNN,50,0.18257563440032354
+Held-out macaque,One-layer BRCNN,51,0.23156470442851715
+Held-out macaque,One-layer BRCNN,52,0.12140834621183307
+Held-out macaque,One-layer BRCNN,53,0.36751750986012754
+Held-out macaque,One-layer BRCNN,54,0.26361879213346745
+Held-out macaque,One-layer BRCNN,55,0.3181303437661214
+Held-out macaque,One-layer BRCNN,56,0.2240195470791861
+Held-out macaque,One-layer BRCNN,57,0.2783888106232305
+Held-out macaque,One-layer BRCNN,58,-0.016984905214285435
+Held-out macaque,One-layer BRCNN,59,0.2791277832337947
+Held-out macaque,One-layer BRCNN,60,0.3006640265408535
+Held-out macaque,One-layer BRCNN,61,0.5279798608284304
+Held-out macaque,One-layer BRCNN,62,0.02125317185300669
+Held-out macaque,One-layer BRCNN,63,0.32331677609766657
+Held-out macaque,One-layer BRCNN,64,0.3422161504331017
+Held-out macaque,One-layer BRCNN,65,0.11315188301229069
+Held-out macaque,One-layer BRCNN,66,0.40725233472157996
+Held-out macaque,One-layer BRCNN,67,0.2475428275896677
+Held-out macaque,One-layer BRCNN,68,0.13605552049717984
+Held-out macaque,One-layer BRCNN,69,0.25688427540573877
+Held-out macaque,One-layer BRCNN,70,0.24847833994986018
+Held-out macaque,One-layer BRCNN,71,0.2706323480075733
+Held-out macaque,One-layer BRCNN,72,0.12941555943783675
+Held-out macaque,One-layer BRCNN,73,0.32353729429226474
+Held-out macaque,One-layer BRCNN,74,0.557468891352225
+Held-out macaque,One-layer BRCNN,75,0.21238638580004077
+Held-out macaque,One-layer BRCNN,76,0.17857668525160997
+Held-out macaque,One-layer BRCNN,77,-0.09264321087341042
+Held-out macaque,One-layer BRCNN,78,0.10389227135069647
+Held-out macaque,One-layer BRCNN,79,0.2794704292115353
+Held-out macaque,One-layer BRCNN,80,-0.14476097153786804
+Held-out macaque,One-layer BRCNN,81,0.19751087621617025
+Held-out macaque,One-layer BRCNN,82,0.006162853288156628
+Held-out macaque,One-layer BRCNN,83,0.3099300336741414
+Held-out macaque,One-layer BRCNN,84,0.223782087507238
+Held-out macaque,One-layer BRCNN,85,0.31913774542458834
+Held-out macaque,One-layer BRCNN,86,0.10947181675214208
+Held-out macaque,One-layer BRCNN,87,0.05680406945096041
+Held-out macaque,One-layer BRCNN,88,0.23421966145637135
+Held-out macaque,One-layer BRCNN,89,0.6592531355689106
+Held-out macaque,One-layer BRCNN,90,-0.1841236043583634
+Held-out macaque,One-layer BRCNN,91,0.05655740747342144
+Held-out macaque,One-layer BRCNN,92,0.12846122557115391
+Held-out macaque,One-layer BRCNN,93,0.2740904654343752
+Held-out macaque,One-layer BRCNN,94,0.7607641348155761
+Held-out macaque,One-layer BRCNN,95,-0.02374025813166379
+Held-out macaque,One-layer BRCNN,96,-0.23866705870628174
+Held-out macaque,One-layer BRCNN,97,-0.05552356530109661
+Held-out macaque,One-layer BRCNN,98,-0.15750702023346277
+Held-out macaque,One-layer BRCNN,99,-0.2674545424310044
+Held-out macaque,One-layer BRCNN,100,-0.4020482580479183
+Held-out macaque,One-layer BRCNN,101,0.11659603644305738
+Held-out macaque,One-layer BRCNN,102,0.011338889439594017
+Held-out macaque,One-layer BRCNN,103,0.24072080423531766
+Held-out macaque,One-layer BRCNN,104,0.2478559873371176
+Held-out macaque,One-layer BRCNN,105,0.14775674464503896
+Held-out macaque,One-layer BRCNN,106,-0.1524899322787173
+Held-out macaque,One-layer BRCNN,107,0.45423150899879694
+Held-out macaque,One-layer BRCNN,108,0.45226277240847235
+Held-out macaque,One-layer BRCNN,109,0.7887665055958183
+Held-out macaque,One-layer BRCNN,110,0.19052645780292232
+Held-out macaque,One-layer BRCNN,111,0.21364978312855123
+Held-out macaque,One-layer BRCNN,112,0.48235227105402545
+Held-out macaque,One-layer BRCNN,113,0.23983953546120107
+Held-out macaque,One-layer BRCNN,114,0.4333781623648425
+Held-out macaque,One-layer BRCNN,115,-0.21629506114155422
+Held-out macaque,One-layer BRCNN,116,0.1664385581539222
+Held-out macaque,One-layer BRCNN,117,0.12532525409387504
+Held-out macaque,One-layer BRCNN,118,0.2479848348167791
+Held-out macaque,One-layer BRCNN,119,0.4592601447536538
+Held-out macaque,One-layer BRCNN,120,-0.3348159262579991
+Held-out macaque,One-layer BRCNN,121,0.30684317289850943
+Held-out macaque,One-layer BRCNN,122,-0.3590620275443604
+Held-out macaque,One-layer BRCNN,123,0.16372259049368615
+Held-out macaque,One-layer BRCNN,124,0.2966484721809482
+Held-out macaque,One-layer BRCNN,125,0.5852067701203553
+Held-out macaque,One-layer BRCNN,126,0.2753580606492549
+Held-out macaque,One-layer BRCNN,127,0.5252765935230688
+Held-out macaque,One-layer BRCNN,128,-0.1367867293297048
+Held-out macaque,One-layer BRCNN,129,-0.037699234193153686
+Held-out macaque,One-layer BRCNN,130,0.03650880953223173
+Held-out macaque,One-layer BRCNN,131,0.5739828264549334
+Held-out macaque,One-layer BRCNN,132,0.3192605405805691
+Held-out macaque,One-layer BRCNN,133,0.013603683771619636
+Held-out macaque,One-layer BRCNN,134,0.1533756555662879
+Held-out macaque,One-layer BRCNN,135,0.15712439925322305
+Held-out macaque,One-layer BRCNN,136,-0.26018981320922624
+Held-out macaque,One-layer BRCNN,137,0.136781121142458
+Held-out macaque,One-layer BRCNN,138,0.5167928070133011
+Held-out macaque,One-layer BRCNN,139,0.790780614060216
+Held-out macaque,One-layer BRCNN,140,0.7944161306947806
+Held-out macaque,One-layer BRCNN,141,0.4949612199904684
+Held-out macaque,One-layer BRCNN,142,0.4614638308459876
+Held-out macaque,One-layer BRCNN,143,0.1922514281648273
+Held-out macaque,One-layer BRCNN,144,-0.038147563363441335
+Held-out macaque,One-layer BRCNN,145,0.06434963249843965
+Held-out macaque,One-layer BRCNN,146,0.37507274995244055
+Held-out macaque,One-layer BRCNN,147,0.1562852942025093
+Held-out macaque,One-layer BRCNN,148,0.027342178430224403
+Held-out macaque,One-layer BRCNN,149,0.07045547015078119
+Held-out macaque,One-layer BRCNN,150,0.6271325017018403
+Held-out macaque,One-layer BRCNN,151,-0.18405940073689656
+Held-out macaque,One-layer BRCNN,152,-0.4099581916453521
+Held-out macaque,One-layer BRCNN,153,-0.22452109487824085
+Held-out macaque,One-layer BRCNN,154,0.04871542973752048
+Held-out macaque,One-layer BRCNN,155,-0.5058438427415398
+Held-out macaque,One-layer BRCNN,156,0.4253944236688283
+Held-out macaque,One-layer BRCNN,157,0.5424070853365698
+Held-out macaque,One-layer BRCNN,158,0.30584942482399935
+Held-out macaque,One-layer BRCNN,159,0.45022492730402924
+Held-out macaque,One-layer BRCNN,160,0.13524382309183205
+Held-out macaque,One-layer BRCNN,161,-0.15037088770101353
+Held-out macaque,One-layer BRCNN,162,0.22206434992927265
+Held-out macaque,One-layer BRCNN,163,-0.6982308738276327
+Held-out macaque,One-layer BRCNN,164,0.2752642060430012
+Held-out macaque,One-layer BRCNN,165,0.5519139828676647
+Held-out macaque,One-layer BRCNN,166,-0.3476625238713078
+Held-out macaque,One-layer BRCNN,167,-0.4493940627493681
+Held-out macaque,One-layer BRCNN,168,0.09277964177819564
+Held-out macaque,One-layer BRCNN,169,-0.2375699339925649
+Held-out macaque,One-layer BRCNN,170,-0.2828909720025923
+Held-out macaque,One-layer BRCNN,171,0.30203873118262425
+Held-out macaque,One-layer BRCNN,172,0.48328611461826254
+Held-out macaque,One-layer BRCNN,173,-0.5123622110760881
+Held-out macaque,One-layer BRCNN,174,0.5773168811847597
+Held-out macaque,One-layer BRCNN,175,0.03343314290311868
+Held-out macaque,One-layer BRCNN,176,0.4124428766922664
+Held-out macaque,One-layer BRCNN,177,0.18529210114447967
+Held-out macaque,One-layer BRCNN,178,0.008190904457956918
+Held-out macaque,One-layer BRCNN,179,-0.11971852935457486
+Held-out macaque,One-layer BRCNN,180,-0.1399580723862329
+Held-out macaque,One-layer BRCNN,181,0.03626923654077499
+Held-out macaque,One-layer BRCNN,182,0.06881520243121497
+Held-out macaque,One-layer BRCNN,183,0.09079896262189598
+Held-out macaque,One-layer BRCNN,184,0.15203324316590042
+Held-out macaque,One-layer BRCNN,185,-0.048664682822457714
+Held-out macaque,One-layer BRCNN,186,0.06568418419479562
+Held-out macaque,One-layer BRCNN,187,0.157018708146902
+Held-out macaque,One-layer BRCNN,188,0.5507273494478419
+Held-out macaque,One-layer BRCNN,189,0.47977072325474873
+Held-out macaque,One-layer BRCNN,190,0.05829602592875626
+Held-out macaque,One-layer BRCNN,191,0.23965082640513452
+Held-out macaque,One-layer BRCNN,192,0.5942317745967935
+Held-out macaque,One-layer BRCNN,193,0.10273933185990633
+Held-out macaque,One-layer BRCNN,194,0.16240776273347463
+Held-out macaque,One-layer BRCNN,195,0.5345451532573952
+Held-out macaque,One-layer BRCNN,196,0.8322349572318294
+Held-out macaque,One-layer BRCNN,197,0.2668669873780346
+Held-out macaque,One-layer BRCNN,198,0.13394184374027457
+Held-out macaque,One-layer BRCNN,199,0.5372269088989934
+Held-out macaque,One-layer BRCNN,200,0.5922215628815501
+Held-out macaque,One-layer BRCNN,201,0.5732866397510026
+Held-out macaque,One-layer BRCNN,202,0.6987089855138745
+Held-out macaque,One-layer BRCNN,203,0.5564119680027027
+Held-out macaque,One-layer BRCNN,204,0.3903777227577943
+Held-out macaque,One-layer BRCNN,205,-0.06336449369796496
+Held-out macaque,One-layer BRCNN,206,-0.0560786356988724
+Held-out macaque,One-layer BRCNN,207,0.12160225272460674
+Held-out macaque,One-layer BRCNN,208,0.2996608367190518
+Held-out macaque,One-layer BRCNN,209,0.2943924089417845
+Held-out macaque,One-layer BRCNN,210,0.0030035775931894944
+Held-out macaque,One-layer BRCNN,211,-0.29714280864014014
+Held-out macaque,One-layer BRCNN,212,0.5618805485575451
+Held-out macaque,One-layer BRCNN,213,0.2910644530272099
+Held-out macaque,One-layer BRCNN,214,0.3835232021711852
+Held-out macaque,One-layer BRCNN,215,0.3686587357482707
+Held-out macaque,One-layer BRCNN,216,0.2277021034705703
+Held-out macaque,One-layer BRCNN,217,0.20291967123261528
+Held-out macaque,One-layer BRCNN,218,0.10271532217387419
+Held-out macaque,One-layer BRCNN,219,0.20389924164612686
+Held-out macaque,Energy,0,0.5289045467946043
+Held-out macaque,Energy,1,0.6291258135548472
+Held-out macaque,Energy,2,0.6871452128873662
+Held-out macaque,Energy,3,0.3342738635728317
+Held-out macaque,Energy,4,0.2925034507014372
+Held-out macaque,Energy,5,0.4441099224565012
+Held-out macaque,Energy,6,0.5906550386696477
+Held-out macaque,Energy,7,0.23898439910675334
+Held-out macaque,Energy,8,0.15676936936184782
+Held-out macaque,Energy,9,0.019606582876181694
+Held-out macaque,Energy,10,0.3013567132731842
+Held-out macaque,Energy,11,0.46422818530376103
+Held-out macaque,Energy,12,0.7792539654860132
+Held-out macaque,Energy,13,0.5076220026143701
+Held-out macaque,Energy,14,0.5647788041820186
+Held-out macaque,Energy,15,0.41962400824655716
+Held-out macaque,Energy,16,0.007198730666198306
+Held-out macaque,Energy,17,0.7500884634259725
+Held-out macaque,Energy,18,0.8298233578547044
+Held-out macaque,Energy,19,0.12238277238933491
+Held-out macaque,Energy,20,0.8167012776699365
+Held-out macaque,Energy,21,0.4640646030527052
+Held-out macaque,Energy,22,0.009274790891494267
+Held-out macaque,Energy,23,0.46364478639034373
+Held-out macaque,Energy,24,0.5303923154273098
+Held-out macaque,Energy,25,0.3034349792257298
+Held-out macaque,Energy,26,0.2049641297738669
+Held-out macaque,Energy,27,0.4250062483951983
+Held-out macaque,Energy,28,0.521944098255818
+Held-out macaque,Energy,29,0.18566558781306555
+Held-out macaque,Energy,30,-0.011483898606385911
+Held-out macaque,Energy,31,0.4145915685943775
+Held-out macaque,Energy,32,0.12664362614965124
+Held-out macaque,Energy,33,0.37792797641316783
+Held-out macaque,Energy,34,0.17146802430015182
+Held-out macaque,Energy,35,0.4110146884584937
+Held-out macaque,Energy,36,0.5648604509476851
+Held-out macaque,Energy,37,0.4969601359789485
+Held-out macaque,Energy,38,0.59693749187325
+Held-out macaque,Energy,39,0.4976487001621125
+Held-out macaque,Energy,40,-0.006975946673434534
+Held-out macaque,Energy,41,0.38644230653420103
+Held-out macaque,Energy,42,0.5461211438922479
+Held-out macaque,Energy,43,0.3163237855069861
+Held-out macaque,Energy,44,0.21746307642533363
+Held-out macaque,Energy,45,0.38747442888830547
+Held-out macaque,Energy,46,0.30291119714065023
+Held-out macaque,Energy,47,0.27791769515383674
+Held-out macaque,Energy,48,0.6399734376526321
+Held-out macaque,Energy,49,0.057667804080910844
+Held-out macaque,Energy,50,0.5680693992396956
+Held-out macaque,Energy,51,-0.032139164529418826
+Held-out macaque,Energy,52,0.4600375788272032
+Held-out macaque,Energy,53,0.3471632994740027
+Held-out macaque,Energy,54,0.6829819489327082
+Held-out macaque,Energy,55,0.4480448514874389
+Held-out macaque,Energy,56,0.26886404833919264
+Held-out macaque,Energy,57,0.6038179815396091
+Held-out macaque,Energy,58,0.09147071280878454
+Held-out macaque,Energy,59,0.5514997567732712
+Held-out macaque,Energy,60,0.72301932302287
+Held-out macaque,Energy,61,0.6047027721021057
+Held-out macaque,Energy,62,0.5189989404024259
+Held-out macaque,Energy,63,0.29484422760342616
+Held-out macaque,Energy,64,0.1142590709259458
+Held-out macaque,Energy,65,0.6674448682002455
+Held-out macaque,Energy,66,0.6343252984508955
+Held-out macaque,Energy,67,0.5575441225585114
+Held-out macaque,Energy,68,0.527032019037563
+Held-out macaque,Energy,69,0.7449032092898414
+Held-out macaque,Energy,70,0.43700991433988956
+Held-out macaque,Energy,71,0.5722568983586857
+Held-out macaque,Energy,72,-0.40845198748914335
+Held-out macaque,Energy,73,0.07736481934244803
+Held-out macaque,Energy,74,0.44899922781348195
+Held-out macaque,Energy,75,-0.004038725557571639
+Held-out macaque,Energy,76,0.029884541965020227
+Held-out macaque,Energy,77,0.23454214343814514
+Held-out macaque,Energy,78,0.7652687692257171
+Held-out macaque,Energy,79,0.4994116682743207
+Held-out macaque,Energy,80,0.3470267086087951
+Held-out macaque,Energy,81,0.38469207069032413
+Held-out macaque,Energy,82,0.31297320442191967
+Held-out macaque,Energy,83,0.45516322419041405
+Held-out macaque,Energy,84,0.45671976882877785
+Held-out macaque,Energy,85,0.2668300746744397
+Held-out macaque,Energy,86,-0.0871676970921802
+Held-out macaque,Energy,87,0.3460366180999127
+Held-out macaque,Energy,88,0.4673479977571501
+Held-out macaque,Energy,89,0.10019596988294611
+Held-out macaque,Energy,90,0.6841093126845498
+Held-out macaque,Energy,91,0.44391715561845296
+Held-out macaque,Energy,92,0.6559546122278356
+Held-out macaque,Energy,93,-0.3359916915783481
+Held-out macaque,Energy,94,0.15549014350817295
+Held-out macaque,Energy,95,-0.15471661488949676
+Held-out macaque,Energy,96,-0.01774299859308115
+Held-out macaque,Energy,97,0.39128846543153323
+Held-out macaque,Energy,98,0.021918553666288473
+Held-out macaque,Energy,99,-0.10832820355806584
+Held-out macaque,Energy,100,-0.06515810271258016
+Held-out macaque,Energy,101,0.5617178797160329
+Held-out macaque,Energy,102,0.23374803266049218
+Held-out macaque,Energy,103,0.5380305944355763
+Held-out macaque,Energy,104,0.6897486047831172
+Held-out macaque,Energy,105,0.45883799648613566
+Held-out macaque,Energy,106,0.12098162480365325
+Held-out macaque,Energy,107,0.26893564821706556
+Held-out macaque,Energy,108,-0.06290561151757114
+Held-out macaque,Energy,109,-0.07770637807306328
+Held-out macaque,Energy,110,0.11054057215793196
+Held-out macaque,Energy,111,0.6759665697878737
+Held-out macaque,Energy,112,0.19085991863410576
+Held-out macaque,Energy,113,-0.07413245435647627
+Held-out macaque,Energy,114,0.21835936567523678
+Held-out macaque,Energy,115,0.027722640867412125
+Held-out macaque,Energy,116,-0.05607740935897625
+Held-out macaque,Energy,117,0.3582351359248797
+Held-out macaque,Energy,118,0.6317205938563617
+Held-out macaque,Energy,119,0.4060604139709449
+Held-out macaque,Energy,120,0.628488136299504
+Held-out macaque,Energy,121,0.5987408870256162
+Held-out macaque,Energy,122,0.4138677361458394
+Held-out macaque,Energy,123,0.669741537754547
+Held-out macaque,Energy,124,0.39891542381790435
+Held-out macaque,Energy,125,0.0256659783430451
+Held-out macaque,Energy,126,0.7250286972265202
+Held-out macaque,Energy,127,0.11428336419083164
+Held-out macaque,Energy,128,0.12358117974401435
+Held-out macaque,Energy,129,0.04085861837029481
+Held-out macaque,Energy,130,0.0008710477511068319
+Held-out macaque,Energy,131,0.38827408736980906
+Held-out macaque,Energy,132,0.6343595589486268
+Held-out macaque,Energy,133,0.501673690785927
+Held-out macaque,Energy,134,0.14202666606349254
+Held-out macaque,Energy,135,0.4511950118412377
+Held-out macaque,Energy,136,-0.19880909275741954
+Held-out macaque,Energy,137,-0.11824083644884945
+Held-out macaque,Energy,138,0.31122043702446994
+Held-out macaque,Energy,139,0.27984683629611123
+Held-out macaque,Energy,140,0.08655444915768042
+Held-out macaque,Energy,141,0.3276602427707632
+Held-out macaque,Energy,142,0.17986347476638254
+Held-out macaque,Energy,143,0.22532229844166216
+Held-out macaque,Energy,144,0.3016849815613433
+Held-out macaque,Energy,145,0.6403790529396333
+Held-out macaque,Energy,146,0.5603833681179192
+Held-out macaque,Energy,147,0.6678587318728464
+Held-out macaque,Energy,148,0.2286575590197643
+Held-out macaque,Energy,149,0.6537541288498832
+Held-out macaque,Energy,150,0.039766957972363084
+Held-out macaque,Energy,151,0.11512288224463836
+Held-out macaque,Energy,152,0.3694085769217397
+Held-out macaque,Energy,153,-0.11386631029897375
+Held-out macaque,Energy,154,-0.28764453141980323
+Held-out macaque,Energy,155,0.22227823775724206
+Held-out macaque,Energy,156,0.2785019095121912
+Held-out macaque,Energy,157,0.23560136974361937
+Held-out macaque,Energy,158,0.5904175115816017
+Held-out macaque,Energy,159,0.646558518061965
+Held-out macaque,Energy,160,-0.26627078206648574
+Held-out macaque,Energy,161,0.19805304271888163
+Held-out macaque,Energy,162,0.28534555108656323
+Held-out macaque,Energy,163,-0.03962286220330489
+Held-out macaque,Energy,164,0.4348397973312136
+Held-out macaque,Energy,165,0.44504687107103985
+Held-out macaque,Energy,166,-0.22303434448075335
+Held-out macaque,Energy,167,0.4446828540035969
+Held-out macaque,Energy,168,0.3728806143749074
+Held-out macaque,Energy,169,0.571655310022843
+Held-out macaque,Energy,170,0.2797968932465195
+Held-out macaque,Energy,171,0.5446390918051368
+Held-out macaque,Energy,172,0.3342787824719894
+Held-out macaque,Energy,173,0.3571234076146463
+Held-out macaque,Energy,174,0.06227799768359333
+Held-out macaque,Energy,175,-0.1862582126232016
+Held-out macaque,Energy,176,0.5179907558762623
+Held-out macaque,Energy,177,0.07616188982003924
+Held-out macaque,Energy,178,0.017955820119094853
+Held-out macaque,Energy,179,0.05849747134006406
+Held-out macaque,Energy,180,0.44920170262017706
+Held-out macaque,Energy,181,0.5403002023681425
+Held-out macaque,Energy,182,0.36149874875574883
+Held-out macaque,Energy,183,0.16808219929384136
+Held-out macaque,Energy,184,0.35004892949944844
+Held-out macaque,Energy,185,0.5501106357536422
+Held-out macaque,Energy,186,0.1582798535879767
+Held-out macaque,Energy,187,-0.1309459383919134
+Held-out macaque,Energy,188,-0.3609693746421362
+Held-out macaque,Energy,189,0.36595313559614967
+Held-out macaque,Energy,190,0.3858293994717242
+Held-out macaque,Energy,191,0.6994193277933783
+Held-out macaque,Energy,192,0.08505766007236283
+Held-out macaque,Energy,193,-0.02635247860286702
+Held-out macaque,Energy,194,0.39022229446229684
+Held-out macaque,Energy,195,0.1010788267773055
+Held-out macaque,Energy,196,-0.034858598688268454
+Held-out macaque,Energy,197,0.2678985764301476
+Held-out macaque,Energy,198,0.15934336941717137
+Held-out macaque,Energy,199,0.426953978851518
+Held-out macaque,Energy,200,0.31357902431791085
+Held-out macaque,Energy,201,0.15572476064509602
+Held-out macaque,Energy,202,0.20585750963355076
+Held-out macaque,Energy,203,0.23375191447405658
+Held-out macaque,Energy,204,0.5198937321829293
+Held-out macaque,Energy,205,-0.026974217088699768
+Held-out macaque,Energy,206,0.006952240281269675
+Held-out macaque,Energy,207,0.4625990124814915
+Held-out macaque,Energy,208,-0.09105742590501985
+Held-out macaque,Energy,209,0.28215187446130835
+Held-out macaque,Energy,210,0.0835579375619292
+Held-out macaque,Energy,211,0.01189668542377657
+Held-out macaque,Energy,212,0.08230754151774103
+Held-out macaque,Energy,213,0.37927993387962905
+Held-out macaque,Energy,214,-0.09841182134877394
+Held-out macaque,Energy,215,-0.15753911942346766
+Held-out macaque,Energy,216,0.40085534165378583
+Held-out macaque,Energy,217,0.42848700348538266
+Held-out macaque,Energy,218,0.24276551507998442
+Held-out macaque,Energy,219,0.3309658304167291
+Held-out macaque,BCNN,0,0.5631116511677102
+Held-out macaque,BCNN,1,0.39984060387999976
+Held-out macaque,BCNN,2,0.7391923889179773
+Held-out macaque,BCNN,3,0.5559555466193185
+Held-out macaque,BCNN,4,0.6037365177748033
+Held-out macaque,BCNN,5,0.5692933027545883
+Held-out macaque,BCNN,6,0.39579719358043197
+Held-out macaque,BCNN,7,0.43254067927418743
+Held-out macaque,BCNN,8,-0.07492868594482369
+Held-out macaque,BCNN,9,0.20630248001746607
+Held-out macaque,BCNN,10,0.32832913733273167
+Held-out macaque,BCNN,11,0.8483678374500848
+Held-out macaque,BCNN,12,0.5711148439646945
+Held-out macaque,BCNN,13,0.1638193266057673
+Held-out macaque,BCNN,14,0.32692522474414465
+Held-out macaque,BCNN,15,0.13050675982646578
+Held-out macaque,BCNN,16,0.3487966525475652
+Held-out macaque,BCNN,17,0.6125358188688376
+Held-out macaque,BCNN,18,0.4306656274727991
+Held-out macaque,BCNN,19,0.36963647246906267
+Held-out macaque,BCNN,20,0.626908677527844
+Held-out macaque,BCNN,21,0.49936056115838146
+Held-out macaque,BCNN,22,0.01472177954134069
+Held-out macaque,BCNN,23,0.7710455615824985
+Held-out macaque,BCNN,24,0.308622131853827
+Held-out macaque,BCNN,25,0.4223239251777615
+Held-out macaque,BCNN,26,0.03732406148699785
+Held-out macaque,BCNN,27,0.41537944218082773
+Held-out macaque,BCNN,28,0.45279234269016577
+Held-out macaque,BCNN,29,0.4877695748516452
+Held-out macaque,BCNN,30,0.4044682417553417
+Held-out macaque,BCNN,31,0.7183571131671747
+Held-out macaque,BCNN,32,0.01245401132384645
+Held-out macaque,BCNN,33,0.6344153235473409
+Held-out macaque,BCNN,34,-0.06461328946151086
+Held-out macaque,BCNN,35,0.4006092949424431
+Held-out macaque,BCNN,36,0.7322099855418327
+Held-out macaque,BCNN,37,0.6815938342403063
+Held-out macaque,BCNN,38,0.7458335860212073
+Held-out macaque,BCNN,39,0.6750286811791623
+Held-out macaque,BCNN,40,0.009678097657650632
+Held-out macaque,BCNN,41,0.7344514431912766
+Held-out macaque,BCNN,42,0.31197734383989567
+Held-out macaque,BCNN,43,0.42358190295120707
+Held-out macaque,BCNN,44,0.2696416950893227
+Held-out macaque,BCNN,45,0.35281952572258024
+Held-out macaque,BCNN,46,0.6265775310111514
+Held-out macaque,BCNN,47,0.33256336308818935
+Held-out macaque,BCNN,48,0.5375306524831889
+Held-out macaque,BCNN,49,-0.02960634352685642
+Held-out macaque,BCNN,50,0.478410768332591
+Held-out macaque,BCNN,51,0.18396188567795307
+Held-out macaque,BCNN,52,0.09507217690205452
+Held-out macaque,BCNN,53,0.3502681990694271
+Held-out macaque,BCNN,54,0.5319778417995792
+Held-out macaque,BCNN,55,0.8324050493097453
+Held-out macaque,BCNN,56,0.637607845209753
+Held-out macaque,BCNN,57,0.7404621496589207
+Held-out macaque,BCNN,58,-0.03834295438992744
+Held-out macaque,BCNN,59,0.3419771722732182
+Held-out macaque,BCNN,60,0.6411202015554827
+Held-out macaque,BCNN,61,0.6356591857928481
+Held-out macaque,BCNN,62,0.05499367055743418
+Held-out macaque,BCNN,63,0.36757522642194923
+Held-out macaque,BCNN,64,0.27059211029185287
+Held-out macaque,BCNN,65,0.6306185158025007
+Held-out macaque,BCNN,66,0.6371212180711752
+Held-out macaque,BCNN,67,0.3497261090414392
+Held-out macaque,BCNN,68,0.36410669543346896
+Held-out macaque,BCNN,69,0.3800335609765778
+Held-out macaque,BCNN,70,0.4523787604982581
+Held-out macaque,BCNN,71,0.5942216107373818
+Held-out macaque,BCNN,72,-0.5116563787966726
+Held-out macaque,BCNN,73,0.052408639358460414
+Held-out macaque,BCNN,74,0.2734117524916158
+Held-out macaque,BCNN,75,0.06088053995220176
+Held-out macaque,BCNN,76,0.26299488035258767
+Held-out macaque,BCNN,77,0.17761940945267546
+Held-out macaque,BCNN,78,0.5116960655756849
+Held-out macaque,BCNN,79,0.43180629457485764
+Held-out macaque,BCNN,80,0.004841280256078981
+Held-out macaque,BCNN,81,0.6319070601701884
+Held-out macaque,BCNN,82,0.2553757191832476
+Held-out macaque,BCNN,83,0.6921326361194247
+Held-out macaque,BCNN,84,0.4328655496964109
+Held-out macaque,BCNN,85,0.5186889430973096
+Held-out macaque,BCNN,86,0.07790153321214546
+Held-out macaque,BCNN,87,0.30048355526488785
+Held-out macaque,BCNN,88,0.33021352431425516
+Held-out macaque,BCNN,89,0.2639220278346038
+Held-out macaque,BCNN,90,0.4682887984741233
+Held-out macaque,BCNN,91,0.4740556999446184
+Held-out macaque,BCNN,92,0.3028582062940305
+Held-out macaque,BCNN,93,-0.31912765087823336
+Held-out macaque,BCNN,94,0.4530566485307116
+Held-out macaque,BCNN,95,-0.27337099926111186
+Held-out macaque,BCNN,96,-0.040497067869218376
+Held-out macaque,BCNN,97,0.15174933508603478
+Held-out macaque,BCNN,98,0.018275299763762624
+Held-out macaque,BCNN,99,-0.19048106732394787
+Held-out macaque,BCNN,100,-0.3839240922603518
+Held-out macaque,BCNN,101,0.4191219415265925
+Held-out macaque,BCNN,102,0.26627287162930297
+Held-out macaque,BCNN,103,0.5677272661573928
+Held-out macaque,BCNN,104,0.716529332830106
+Held-out macaque,BCNN,105,0.42629358434712245
+Held-out macaque,BCNN,106,-0.1953304319078985
+Held-out macaque,BCNN,107,0.4516219352080545
+Held-out macaque,BCNN,108,0.14587145744580943
+Held-out macaque,BCNN,109,0.25274568911974915
+Held-out macaque,BCNN,110,0.1784379647729395
+Held-out macaque,BCNN,111,0.541435439686305
+Held-out macaque,BCNN,112,0.3052920718721856
+Held-out macaque,BCNN,113,-0.015115404293441936
+Held-out macaque,BCNN,114,0.3302901430384513
+Held-out macaque,BCNN,115,-0.41334183398649277
+Held-out macaque,BCNN,116,0.1923954333104994
+Held-out macaque,BCNN,117,0.5515439883467099
+Held-out macaque,BCNN,118,0.6193723461860061
+Held-out macaque,BCNN,119,0.3141078581850018
+Held-out macaque,BCNN,120,0.22681848438735447
+Held-out macaque,BCNN,121,0.5692945507527549
+Held-out macaque,BCNN,122,0.16553463326568912
+Held-out macaque,BCNN,123,0.5703899226747654
+Held-out macaque,BCNN,124,0.4379792871070689
+Held-out macaque,BCNN,125,0.1864344697327682
+Held-out macaque,BCNN,126,0.6957924043558943
+Held-out macaque,BCNN,127,0.28970877892978236
+Held-out macaque,BCNN,128,0.11849815861882373
+Held-out macaque,BCNN,129,-0.04888199241110945
+Held-out macaque,BCNN,130,0.16682730227593015
+Held-out macaque,BCNN,131,0.6894024471979254
+Held-out macaque,BCNN,132,0.7981339555693109
+Held-out macaque,BCNN,133,0.24443376271874365
+Held-out macaque,BCNN,134,0.3629373079893866
+Held-out macaque,BCNN,135,0.41919841756484527
+Held-out macaque,BCNN,136,-0.4963413969611537
+Held-out macaque,BCNN,137,-0.3464679841386543
+Held-out macaque,BCNN,138,0.3181689256653188
+Held-out macaque,BCNN,139,0.42297754233163987
+Held-out macaque,BCNN,140,0.4669353081650853
+Held-out macaque,BCNN,141,0.24508479814772832
+Held-out macaque,BCNN,142,0.33058732510675504
+Held-out macaque,BCNN,143,0.3329910928201437
+Held-out macaque,BCNN,144,0.1448223227804646
+Held-out macaque,BCNN,145,0.34357868630863186
+Held-out macaque,BCNN,146,0.646959983170911
+Held-out macaque,BCNN,147,0.4353577375372069
+Held-out macaque,BCNN,148,0.10020143867685607
+Held-out macaque,BCNN,149,0.40047770588974185
+Held-out macaque,BCNN,150,0.31718485764895055
+Held-out macaque,BCNN,151,-0.009522186598873893
+Held-out macaque,BCNN,152,0.11082485884011213
+Held-out macaque,BCNN,153,-0.27919614461558767
+Held-out macaque,BCNN,154,-0.30393982230587413
+Held-out macaque,BCNN,155,0.022487209541103954
+Held-out macaque,BCNN,156,0.5739467888852544
+Held-out macaque,BCNN,157,0.5713827842030456
+Held-out macaque,BCNN,158,0.3766404826221691
+Held-out macaque,BCNN,159,0.6702151917981198
+Held-out macaque,BCNN,160,-0.031235458848738167
+Held-out macaque,BCNN,161,-0.04769685106840479
+Held-out macaque,BCNN,162,0.13505455390171986
+Held-out macaque,BCNN,163,-0.38092713816663154
+Held-out macaque,BCNN,164,0.6042624063105634
+Held-out macaque,BCNN,165,0.5416934476691153
+Held-out macaque,BCNN,166,-0.4515262957127683
+Held-out macaque,BCNN,167,0.1601640197957104
+Held-out macaque,BCNN,168,0.7377103534051304
+Held-out macaque,BCNN,169,0.43078740236073143
+Held-out macaque,BCNN,170,-0.10388400614669527
+Held-out macaque,BCNN,171,0.6249424789872073
+Held-out macaque,BCNN,172,0.6419087193858722
+Held-out macaque,BCNN,173,-0.12957671736470489
+Held-out macaque,BCNN,174,0.39632742916893454
+Held-out macaque,BCNN,175,-0.25791956838369656
+Held-out macaque,BCNN,176,0.4103777711525672
+Held-out macaque,BCNN,177,0.23861547553523055
+Held-out macaque,BCNN,178,-0.005923193958048096
+Held-out macaque,BCNN,179,-0.30589339661726794
+Held-out macaque,BCNN,180,0.03480176030510455
+Held-out macaque,BCNN,181,0.3751691500490514
+Held-out macaque,BCNN,182,0.578195388027433
+Held-out macaque,BCNN,183,0.015565426232635739
+Held-out macaque,BCNN,184,0.3354497963812244
+Held-out macaque,BCNN,185,0.6820386388157401
+Held-out macaque,BCNN,186,-0.03990219507319911
+Held-out macaque,BCNN,187,-0.029952582698759073
+Held-out macaque,BCNN,188,-0.1436577780688751
+Held-out macaque,BCNN,189,0.43249645954454696
+Held-out macaque,BCNN,190,0.43949424145827226
+Held-out macaque,BCNN,191,0.45709302958414993
+Held-out macaque,BCNN,192,0.23832785502532072
+Held-out macaque,BCNN,193,0.04152331950450986
+Held-out macaque,BCNN,194,0.32456633014166386
+Held-out macaque,BCNN,195,0.285896926783611
+Held-out macaque,BCNN,196,0.34615698693065217
+Held-out macaque,BCNN,197,0.3102953165030712
+Held-out macaque,BCNN,198,0.25199051735532024
+Held-out macaque,BCNN,199,0.7585284578718882
+Held-out macaque,BCNN,200,0.5493862771093818
+Held-out macaque,BCNN,201,0.32802516751199523
+Held-out macaque,BCNN,202,0.44852518880547876
+Held-out macaque,BCNN,203,0.4771264924661542
+Held-out macaque,BCNN,204,0.699592100614248
+Held-out macaque,BCNN,205,0.024805705134654733
+Held-out macaque,BCNN,206,-0.007226488547414784
+Held-out macaque,BCNN,207,0.6569025862586637
+Held-out macaque,BCNN,208,0.12690037145941266
+Held-out macaque,BCNN,209,0.2942175602825648
+Held-out macaque,BCNN,210,0.10263414428555385
+Held-out macaque,BCNN,211,-0.20290161174975072
+Held-out macaque,BCNN,212,0.5955669222536879
+Held-out macaque,BCNN,213,0.6947251079066057
+Held-out macaque,BCNN,214,0.21942980539564305
+Held-out macaque,BCNN,215,-0.0647335430815534
+Held-out macaque,BCNN,216,0.7307404397894639
+Held-out macaque,BCNN,217,0.6215854118051919
+Held-out macaque,BCNN,218,0.623432955813563
+Held-out macaque,BCNN,219,0.6484311806428937
