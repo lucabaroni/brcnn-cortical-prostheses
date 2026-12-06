@@ -40,6 +40,10 @@ python -m experiments.map_errors.score combined
 
 The accuracy and size summaries regenerate the CSVs in [encoding](experiments/encoding/). The plotting commands write the encoding panels and perturbation plots under `recomputed/`. Each accuracy estimate divides a neuron's trial-averaged Pearson correlation by its estimated noise ceiling. Whiskers are 95% image-jackknife intervals. Comparisons use paired image deletions and Holm correction. Shading in the perturbation plots gives the central 95% range across perturbation draws.
 
+### Figure 1 · Natural vision and cortical prostheses
+
+[![Figure 1. Schematic of natural V1 responses and how retinotopic position and orientation preference can guide cortical stimulation.](figures/figure1.png)](figures/figure1.png)
+
 ### Figure 2 · Macaque V1
 
 [![Figure 2. Architecture, cross-animal prediction accuracy, MEIs and grating size tuning.](figures/figure2.png)](figures/figure2.pdf)
