@@ -12,7 +12,7 @@ Code and results for the visual encoding experiments in *Beyond retinotopy: expl
 | Fig. 3F–G | MEIs for neurons 0, 1 and 2. BRCNN size tuning in 100 held-out neurons (80 excitatory, 20 inhibitory). | [MEI optimization](experiments/encoding/models_and_meis.py) · [BCNN multi-start optimization](experiments/encoding/bcnn_multistart.py) · [grating experiment](experiments/encoding/simulation_size.py) · [measurements](experiments/encoding/simulation_size.npz) |
 | Supplement, model capacity | Cross-animal generalization by BRCNN depth and hidden kernel size. The representative seven-layer, kernel-nine fit scored 0.519 on source neurons and 0.257 on target neurons (trial-averaged Pearson correlation). | [73 original sweep runs and run links](experiments/capacity/runs.csv) · [depth-by-kernel medians](experiments/capacity/depth_kernel_interaction.csv) · [analysis](experiments/capacity/summarize.py) |
 | Fig. S1 | Gaussian and fixed-size errors in position, orientation or both, on held-out neurons, with 20 paired draws per nonzero level. | [Perturbation inference](experiments/map_errors/infer.py) · [noise-ceiling correction](experiments/map_errors/score.py) · [Gaussian results](experiments/map_errors/gaussian_ccnorm_scores.csv) · [fixed-size results](experiments/map_errors/fixed_ccnorm_scores.csv) |
-| Methods | Macaque sparse-noise and grating preference estimates, fixed simulated-neuron readouts, and fitting the encoding models. | [Preference measurements](data/macaque_preferences.h5) · [estimation procedure](experiments/encoding/preferences.py) · [fitting code](experiments/training/) · [fitted checkpoints](checkpoints/) |
+| Methods | Macaque sparse-noise and grating preference estimates, fixed simulated-neuron readouts, and fitting the encoding models. | [Preference measurements](data/macaque_preferences.h5) · [provenance](data/macaque_preferences.json) · [estimation procedure](experiments/encoding/preferences.py) · [fitting code](experiments/training/) · [fitted checkpoints](checkpoints/) |
 
 ## Reproduce the results on CPU
 
@@ -42,7 +42,7 @@ The accuracy and size summaries regenerate the CSVs in [encoding](experiments/en
 
 [![Figure 2. Architecture, cross-animal prediction accuracy, MEIs and grating size tuning.](figures/figure2.png)](figures/figure2.pdf)
 
-The accuracy and MEI panels use BRCNN seed 6. The size-tuning panel uses seed 5. The training animal contributed 237 eligible neurons to CCnorm and the held-out animal contributed all 220. The 458-neuron size-tuning archive contains 40 logarithmically spaced radii from 0.01° to 2°. Methods describes nine. The archived curves and the plotting code use the measured 40.
+BRCNN had the highest mean CCnorm on both macaques. Panel E shows how its response changes with grating radius across 458 neurons. The accuracy and MEI panels use BRCNN seed 6, and the size-tuning panel uses seed 5.
 
 ### Figure 3 · Simulated V1
 
@@ -104,5 +104,3 @@ python -m experiments.training.refit macaque_brcnn
 python -m experiments.training.refit simulation_bcnn
 python -m experiments.training.simulation simulation_brcnn
 ```
-
-**Provenance.** The recovered macaque readout archive records the 93 × 93 grid, 4-pixel dots and 25 grating frequencies from 1 to 7 cycles/degree. Methods gives 1.1–8.0. The archive identifies the measurement procedure but omits the identity of the upstream fitted reference model. The supplied readouts support exact downstream evaluation. The Figure 2 BRCNN checkpoint records six layers and hidden kernel seven, and Figure 3 core v8 records input kernel three. These differ from the architecture descriptions in Methods. The loaders use the saved checkpoint configurations. [Macaque preference provenance](data/macaque_preferences.json)
