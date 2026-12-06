@@ -13,7 +13,7 @@ This repository contains the code and results for experiments testing how accura
 | Fig. 3D–E | Natural-image prediction in 25,000 training and 21,875 held-out simulated V1 neurons, using 250 images with 100 repeats. BRCNN, energy and BCNN. | [Model inference](experiments/encoding/simulation_predictions.py) · [scores](experiments/encoding/simulation_scores.csv) · [paired comparisons](experiments/encoding/simulation_comparisons.csv) · [per-neuron CCnorm](experiments/encoding/simulation_neurons.csv) |
 | Fig. 3F–G | MEIs for neurons 0, 1 and 2. BRCNN size tuning in 100 held-out neurons (80 excitatory, 20 inhibitory). | [MEI optimization](experiments/encoding/models_and_meis.py) · [BCNN multi-start optimization](experiments/encoding/bcnn_multistart.py) · [grating experiment](experiments/encoding/simulation_size.py) · [measurements](experiments/encoding/simulation_size.npz) |
 | Supplement, model capacity | Cross-animal generalization by BRCNN depth and hidden kernel size. The representative seven-layer, kernel-nine fit scored 0.519 on source neurons and 0.257 on target neurons (trial-averaged Pearson correlation). | [73 original sweep runs and run links](experiments/capacity/runs.csv) · [depth-by-kernel medians](experiments/capacity/depth_kernel_interaction.csv) · [analysis](experiments/capacity/summarize.py) |
-| Fig. S1 | Gaussian and fixed-size errors in position, orientation or both, on held-out neurons, with 20 paired draws per nonzero level. | [Perturbation inference](experiments/map_errors/infer.py) · [noise-ceiling correction](experiments/map_errors/score.py) · [Gaussian results](experiments/map_errors/gaussian_ccnorm_scores.csv) · [fixed-size results](experiments/map_errors/fixed_ccnorm_scores.csv) |
+| Supplement, errors in neuron preferences | Gaussian and fixed-size errors in position, orientation or both, on held-out neurons, with 20 paired draws per nonzero level. | [Perturbation inference](experiments/map_errors/infer.py) · [noise-ceiling correction](experiments/map_errors/score.py) · [Gaussian results](experiments/map_errors/gaussian_ccnorm_scores.csv) · [fixed-size results](experiments/map_errors/fixed_ccnorm_scores.csv) |
 | Methods | Macaque sparse-noise and grating preference estimates, fixed simulated-neuron readouts, and fitting the encoding models. | [Preference measurements](data/macaque_preferences.h5) · [provenance](data/macaque_preferences.json) · [estimation procedure](experiments/encoding/preferences.py) · [fitting code](experiments/training/) · [fitted checkpoints](checkpoints/) |
 
 ## Reproduce the results on CPU
@@ -38,7 +38,7 @@ python -m experiments.map_errors.score fixed
 python -m experiments.map_errors.score combined
 ```
 
-The accuracy and size summaries regenerate the CSVs in [encoding](experiments/encoding/). The plotting commands write the measured panels and the combined S1 figure under `recomputed/`. Each accuracy estimate divides a neuron's trial-averaged Pearson correlation by its estimated noise ceiling. Whiskers are 95% image-jackknife intervals. Comparisons use paired image deletions and Holm correction. S1 shading gives the central 95% range across perturbation draws.
+The accuracy and size summaries regenerate the CSVs in [encoding](experiments/encoding/). The plotting commands write the encoding panels and perturbation plots under `recomputed/`. Each accuracy estimate divides a neuron's trial-averaged Pearson correlation by its estimated noise ceiling. Whiskers are 95% image-jackknife intervals. Comparisons use paired image deletions and Holm correction. Shading in the perturbation plots gives the central 95% range across perturbation draws.
 
 ### Figure 2 · Macaque V1
 
@@ -51,12 +51,6 @@ BRCNN had the highest mean CCnorm on both macaques. Panel E shows how its respon
 [![Figure 3. Simulation framework and encoding results for held-out images and neurons.](figures/figure3.png)](figures/figure3.pdf)
 
 Panels D–G use BRCNN core v8, the January 2025 energy fit and BCNN trial 10. Mean held-out CCnorm is 0.613 for BRCNN, 0.367 for energy and 0.368 for BCNN. Panels A–C illustrate the simulation framework.
-
-### Figure S1 · Errors in neuron preferences
-
-[![Figure S1. Encoding accuracy under Gaussian and fixed-size errors in macaque and simulated V1.](figures/figureS1.png)](figures/figureS1.pdf)
-
-At the largest combined Gaussian error (2° radial RMS and 90° orientation SD), macaque BRCNN falls from 0.402 to 0.064 and simulated BRCNN from 0.612 to 0.009. S1 uses three macaque refits per model family and one fit per family for simulated V1. The separate checkpoint names in the archive identify these fits.
 
 ## Run the fitted models or repeat training
 
