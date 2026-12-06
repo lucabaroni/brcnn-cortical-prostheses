@@ -50,11 +50,11 @@ The accuracy and size summaries regenerate the CSVs in [encoding](experiments/en
 
 BRCNN had the highest mean CCnorm on both macaques. Panel E shows how its response changes with grating radius across 458 neurons. The accuracy and MEI panels use BRCNN seed 6, and the size-tuning panel uses seed 5.
 
-### Figure 3 · Simulated V1
+### Figure 4 · Stimulation fidelity on handwritten digits
 
-[![Figure 3. Simulation framework and encoding results for held-out images and neurons.](figures/figure3.png)](figures/figure3.pdf)
+![Figure 4B excerpt showing target V1 responses to digits 5 and 0, with stimulation patterns and evoked responses for BRCNN and retinotopic stimulation.](figures/figure4-mnist-comparison.png)
 
-Panels D–G use BRCNN core v8, the January 2025 energy fit and BCNN trial 10. Mean held-out CCnorm is 0.613 for BRCNN, 0.367 for energy and 0.368 for BCNN. Panels A–C illustrate the simulation framework.
+Across the 30 MNIST digits, BRCNN stimulation had the highest mean per-image correlation with the natural-vision target, and retinotopic stimulation had the lowest (Figure 4C). The excerpt shows the two example digits from Figure 4B.
 
 ## Run the fitted models or repeat training
 
