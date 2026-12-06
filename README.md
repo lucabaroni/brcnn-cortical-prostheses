@@ -1,4 +1,4 @@
-# Beyond retinotopy: exploiting native visual representations in cortical neuroprostheses for vision loss remediation
+# BEYOND RETINOTOPY:<br>EXPLOITING NATIVE VISUAL REPRESENTATIONS IN CORTICAL NEUROPROSTHESES FOR VISION LOSS REMEDIATION
 
 Luca Baroni, Martin Picek, Saumil Patel, Andreas S. Tolias and Jan Antolik
 
