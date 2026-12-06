@@ -76,10 +76,15 @@ def main():
     parser.add_argument("fit", choices=sorted(recipes))
     parser.add_argument("--output", type=Path, default=Path("recomputed/training"))
     parser.add_argument("--device", default="cuda:0")
+    parser.add_argument("--seed", type=int, choices=range(10), help="Initialization for a macaque_brcnn refit")
     args = parser.parse_args()
+    if args.seed is not None and args.fit != "macaque_brcnn":
+        parser.error("--seed applies to macaque_brcnn")
     torch.cuda.set_device(args.device)
     recipe = recipes[args.fit]
     destination = args.output / args.fit
+    if args.seed is not None:
+        destination = destination / f"seed_{args.seed}"
     destination.mkdir(parents=True, exist_ok=True)
     if args.fit == "simulation_bcnn":
         from .simulation_bcnn_data import prepare_data
@@ -95,6 +100,8 @@ def main():
             else prepare_refit(source, destination)
         )
     config = torch.load(K / (args.fit + ".pt"), map_location="cpu")["config"]
+    if args.seed is not None:
+        config["seed"] = args.seed
     train(config, data, destination, args.device, schedule=recipe["schedule"])
 
 
