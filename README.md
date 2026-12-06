@@ -4,17 +4,21 @@ Luca Baroni, Martin Picek, Saumil Patel, Andreas S. Tolias and Jan Antolik
 
 This repository contains the code and results for experiments testing how accurately a model can predict a V1 neuron's response to a natural image given its retinotopic position and preferred orientation.
 
-## Experiment index
+## Figure 1 · Natural vision and cortical prostheses
 
-| Paper | Experiment | Code and saved results |
-| --- | --- | --- |
-| Fig. 2B–C | Natural-image prediction in 238 training and 220 held-out macaque neurons, using 75 test images per animal. BRCNN, energy, position-only BCNN and one-layer BRCNN. | [Accuracy and image jackknife](experiments/encoding/accuracy.py) · [scores](experiments/encoding/macaque_scores.csv) · [paired comparisons](experiments/encoding/macaque_comparisons.csv) · [per-neuron CCnorm](experiments/encoding/macaque_neurons.csv) |
-| Fig. 2D–E | Maximally exciting images (MEIs) for neurons 0, 72 and 79. Disk-grating size tuning across both macaques. | [MEI optimization and image archives](experiments/encoding/) · [458-neuron measurements](experiments/encoding/macaque_size.h5) · [size-tuning curves](experiments/encoding/size_tuning.csv) |
-| Fig. 3D–E | Natural-image prediction in 25,000 training and 21,875 held-out simulated V1 neurons, using 250 images with 100 repeats. BRCNN, energy and BCNN. | [Model inference](experiments/encoding/simulation_predictions.py) · [scores](experiments/encoding/simulation_scores.csv) · [paired comparisons](experiments/encoding/simulation_comparisons.csv) · [per-neuron CCnorm](experiments/encoding/simulation_neurons.csv) |
-| Fig. 3F–G | MEIs for neurons 0, 1 and 2. BRCNN size tuning in 100 held-out neurons (80 excitatory, 20 inhibitory). | [MEI optimization](experiments/encoding/models_and_meis.py) · [BCNN multi-start optimization](experiments/encoding/bcnn_multistart.py) · [grating experiment](experiments/encoding/simulation_size.py) · [measurements](experiments/encoding/simulation_size.npz) |
-| Supplement, model capacity | Cross-animal generalization by BRCNN depth and hidden kernel size. The representative seven-layer, kernel-nine fit scored 0.519 on source neurons and 0.257 on target neurons (trial-averaged Pearson correlation). | [73 original sweep runs and run links](experiments/capacity/runs.csv) · [depth-by-kernel medians](experiments/capacity/depth_kernel_interaction.csv) · [analysis](experiments/capacity/summarize.py) |
-| Supplement, errors in neuron preferences | Gaussian and fixed-size errors in position, orientation or both, on held-out neurons, with 20 paired draws per nonzero level. | [Perturbation inference](experiments/map_errors/infer.py) · [noise-ceiling correction](experiments/map_errors/score.py) · [Gaussian results](experiments/map_errors/gaussian_ccnorm_scores.csv) · [fixed-size results](experiments/map_errors/fixed_ccnorm_scores.csv) |
-| Methods | Macaque sparse-noise and grating preference estimates, fixed simulated-neuron readouts, and fitting the encoding models. | [Preference measurements](data/macaque_preferences.h5) · [provenance](data/macaque_preferences.json) · [estimation procedure](experiments/encoding/preferences.py) · [fitting code](experiments/training/) · [fitted checkpoints](checkpoints/) |
+[![Figure 1. Schematic of natural V1 responses and how retinotopic position and orientation preference can guide cortical stimulation.](figures/figure1.png)](figures/figure1.png)
+
+## Figure 2 · Macaque V1
+
+[![Figure 2. Architecture, cross-animal prediction accuracy, MEIs and grating size tuning.](figures/figure2.png)](figures/figure2.pdf)
+
+BRCNN had the highest mean CCnorm on both macaques. Panel E shows how its response changes with grating radius across 458 neurons. The accuracy and MEI panels use BRCNN seed 6, and the size-tuning panel uses seed 5.
+
+## Figure 4 · Stimulation fidelity on handwritten digits
+
+![Figure 4B excerpt showing target V1 responses to digits 5 and 0, with stimulation patterns and evoked responses for BRCNN and retinotopic stimulation.](figures/figure4-mnist-comparison.png)
+
+Across the 30 MNIST digits, BRCNN stimulation had the highest mean per-image correlation with the natural-vision target, and retinotopic stimulation had the lowest (Figure 4C). Figure 4B shows two example digits at the calibrated stimulation intensities of 0.10 for BRCNN and 0.025 for retinotopic stimulation.
 
 ## Reproduce the results on CPU
 
@@ -37,24 +41,6 @@ python -m experiments.map_errors.score gaussian
 python -m experiments.map_errors.score fixed
 python -m experiments.map_errors.score combined
 ```
-
-The accuracy and size summaries regenerate the CSVs in [encoding](experiments/encoding/). The plotting commands write the encoding panels and perturbation plots under `recomputed/`. Each accuracy estimate divides a neuron's trial-averaged Pearson correlation by its estimated noise ceiling. Whiskers are 95% image-jackknife intervals. Comparisons use paired image deletions and Holm correction. Shading in the perturbation plots gives the central 95% range across perturbation draws.
-
-### Figure 1 · Natural vision and cortical prostheses
-
-[![Figure 1. Schematic of natural V1 responses and how retinotopic position and orientation preference can guide cortical stimulation.](figures/figure1.png)](figures/figure1.png)
-
-### Figure 2 · Macaque V1
-
-[![Figure 2. Architecture, cross-animal prediction accuracy, MEIs and grating size tuning.](figures/figure2.png)](figures/figure2.pdf)
-
-BRCNN had the highest mean CCnorm on both macaques. Panel E shows how its response changes with grating radius across 458 neurons. The accuracy and MEI panels use BRCNN seed 6, and the size-tuning panel uses seed 5.
-
-### Figure 4 · Stimulation fidelity on handwritten digits
-
-![Figure 4B excerpt showing target V1 responses to digits 5 and 0, with stimulation patterns and evoked responses for BRCNN and retinotopic stimulation.](figures/figure4-mnist-comparison.png)
-
-Across the 30 MNIST digits, BRCNN stimulation had the highest mean per-image correlation with the natural-vision target, and retinotopic stimulation had the lowest (Figure 4C). Figure 4B shows two example digits at the calibrated stimulation intensities of 0.10 for BRCNN and 0.025 for retinotopic stimulation.
 
 ## Run the fitted models or repeat training
 
