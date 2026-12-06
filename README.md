@@ -1,6 +1,8 @@
-# Beyond retinotopy
+# Beyond retinotopy: exploiting native visual representations in cortical neuroprostheses for vision loss remediation
 
-Code and results for the visual encoding experiments in *Beyond retinotopy: exploiting native visual representations in cortical neuroprostheses for vision loss remediation*, by Luca Baroni, Martin Picek, Saumil Patel, Andreas S. Tolias and Jan Antolik. The paper asks how accurately a model can predict a V1 neuron's response to a natural image given its retinotopic position and preferred orientation. This branch follows the [updated manuscript](https://github.com/lucabaroni/BRCNN_stim_paper/tree/217bce9ef8e3f3de8dc64630e5a8481280c55d03). [Preprint and citation](https://doi.org/10.1101/2025.11.03.684808)
+Luca Baroni, Martin Picek, Saumil Patel, Andreas S. Tolias and Jan Antolik
+
+This repository contains the code and results for experiments testing how accurately a model can predict a V1 neuron's response to a natural image given its retinotopic position and preferred orientation.
 
 ## Experiment index
 
@@ -48,7 +50,7 @@ BRCNN had the highest mean CCnorm on both macaques. Panel E shows how its respon
 
 [![Figure 3. Simulation framework and encoding results for held-out images and neurons.](figures/figure3.png)](figures/figure3.pdf)
 
-Panels D–G use BRCNN core v8, the January 2025 energy fit and BCNN trial 10. Mean held-out CCnorm is 0.613 for BRCNN, 0.367 for energy and 0.368 for BCNN. Panels A–C are the manuscript's framework illustration.
+Panels D–G use BRCNN core v8, the January 2025 energy fit and BCNN trial 10. Mean held-out CCnorm is 0.613 for BRCNN, 0.367 for energy and 0.368 for BCNN. Panels A–C illustrate the simulation framework.
 
 ### Figure S1 · Errors in neuron preferences
 
