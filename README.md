@@ -54,7 +54,7 @@ BRCNN had the highest mean CCnorm on both macaques. Panel E shows how its respon
 
 ![Figure 4B excerpt showing target V1 responses to digits 5 and 0, with stimulation patterns and evoked responses for BRCNN and retinotopic stimulation.](figures/figure4-mnist-comparison.png)
 
-Across the 30 MNIST digits, BRCNN stimulation had the highest mean per-image correlation with the natural-vision target, and retinotopic stimulation had the lowest (Figure 4C). The excerpt shows the two example digits from Figure 4B.
+Across the 30 MNIST digits, BRCNN stimulation had the highest mean per-image correlation with the natural-vision target, and retinotopic stimulation had the lowest (Figure 4C). Figure 4B shows two example digits at the calibrated stimulation intensities of 0.10 for BRCNN and 0.025 for retinotopic stimulation.
 
 ## Run the fitted models or repeat training
 
