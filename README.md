@@ -4,7 +4,7 @@ Luca Baroni, Martin Picek, Saumil Patel, Andreas S. Tolias and Jan Antolik
 
 This repository contains the code and results for experiments testing how accurately a model can predict a V1 neuron's response to a natural image given its retinotopic position and preferred orientation. The [companion stimulation repository](https://github.com/lucabaroni/beyond-retinotopy-stimulation) contains the code and setup instructions for the cortical stimulation experiments.
 
-[![Schematic of natural V1 responses and how retinotopic position and orientation preference can guide cortical stimulation.](figures/figure1.png)](figures/figure1.png)
+[![Schematic of natural V1 responses and how retinotopic position and orientation preference can guide cortical stimulation.](figures/cortical-prosthesis-overview.png)](figures/cortical-prosthesis-overview.png)
 
 [![Architecture, cross-animal prediction accuracy, MEIs and grating size tuning.](figures/figure2.png)](figures/figure2.pdf)
 
