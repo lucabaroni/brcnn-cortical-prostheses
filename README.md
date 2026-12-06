@@ -8,8 +8,6 @@ This repository contains the code and results for experiments testing how accura
 
 [![Architecture, cross-animal prediction accuracy, MEIs and grating size tuning.](figures/figure2.png)](figures/figure2.pdf)
 
-BRCNN had the highest mean CCnorm on both macaques. The size-tuning curves show how its response changes with grating radius across 458 neurons. The accuracy and MEI panels use BRCNN seed 6, and the size-tuning panel uses seed 5.
-
 ![Target V1 responses to digits 5 and 0, with stimulation patterns and evoked responses for BRCNN and retinotopic stimulation.](figures/figure4-mnist-comparison.png)
 
 ## Reproduce the results on CPU
