@@ -1,22 +1,16 @@
-# BEYOND RETINOTOPY:<br>EXPLOITING NATIVE VISUAL REPRESENTATIONS IN CORTICAL NEUROPROSTHESES FOR VISION LOSS REMEDIATION
+# Beyond Retinotopy:<br>Exploiting Native Visual Representations in Cortical Neuroprostheses for Vision Loss Remediation
 
 Luca Baroni, Martin Picek, Saumil Patel, Andreas S. Tolias and Jan Antolik
 
 This repository contains the code and results for experiments testing how accurately a model can predict a V1 neuron's response to a natural image given its retinotopic position and preferred orientation.
 
-## Figure 1 · Natural vision and cortical prostheses
+[![Schematic of natural V1 responses and how retinotopic position and orientation preference can guide cortical stimulation.](figures/figure1.png)](figures/figure1.png)
 
-[![Figure 1. Schematic of natural V1 responses and how retinotopic position and orientation preference can guide cortical stimulation.](figures/figure1.png)](figures/figure1.png)
+[![Architecture, cross-animal prediction accuracy, MEIs and grating size tuning.](figures/figure2.png)](figures/figure2.pdf)
 
-## Figure 2 · Macaque V1
+BRCNN had the highest mean CCnorm on both macaques. The size-tuning curves show how its response changes with grating radius across 458 neurons. The accuracy and MEI panels use BRCNN seed 6, and the size-tuning panel uses seed 5.
 
-[![Figure 2. Architecture, cross-animal prediction accuracy, MEIs and grating size tuning.](figures/figure2.png)](figures/figure2.pdf)
-
-BRCNN had the highest mean CCnorm on both macaques. Panel E shows how its response changes with grating radius across 458 neurons. The accuracy and MEI panels use BRCNN seed 6, and the size-tuning panel uses seed 5.
-
-## Figure 4 · Stimulation fidelity on handwritten digits
-
-![Figure 4B excerpt showing target V1 responses to digits 5 and 0, with stimulation patterns and evoked responses for BRCNN and retinotopic stimulation.](figures/figure4-mnist-comparison.png)
+![Target V1 responses to digits 5 and 0, with stimulation patterns and evoked responses for BRCNN and retinotopic stimulation.](figures/figure4-mnist-comparison.png)
 
 ## Reproduce the results on CPU
 
@@ -32,8 +26,8 @@ python -m pip install -r requirements.txt
 python -m experiments.encoding.accuracy macaque
 python -m experiments.encoding.accuracy simulation
 python -m experiments.encoding.size_summary
-python -m experiments.encoding.plot_panels macaque recomputed/figure2-panels.pdf
-python -m experiments.encoding.plot_panels simulation recomputed/figure3-panels.pdf
+python -m experiments.encoding.plot_panels macaque recomputed/macaque-panels.pdf
+python -m experiments.encoding.plot_panels simulation recomputed/simulation-panels.pdf
 python -m experiments.capacity.summarize
 python -m experiments.map_errors.score gaussian
 python -m experiments.map_errors.score fixed
